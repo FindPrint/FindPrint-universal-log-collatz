@@ -1,0 +1,14 @@
+name: Collatz reproducibility
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  exact-and-artifact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m collatz.reproduce_exact
+      - run: python -m collatz.v720
+      - run: git diff --exit-code -- results/v714.json results/v715.json results/v716.json results/v717.json results/v720.json results/v720_small.json
