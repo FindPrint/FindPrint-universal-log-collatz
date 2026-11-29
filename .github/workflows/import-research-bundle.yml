@@ -1,0 +1,32 @@
+name: Import verified full research history
+on:
+  push:
+    branches:
+      - 'transport/v7.59-full-import'
+    paths:
+      - 'transport/READY.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Assemble and verify the archived bundle
+        run: |
+          python scripts/assemble_transport.py "${RUNNER_TEMP}/research.git.bundle"
+          git bundle verify "${RUNNER_TEMP}/research.git.bundle"
+      - name: Import original commit graph and tags
+        run: |
+          git fetch "${RUNNER_TEMP}/research.git.bundle" 'refs/heads/master:refs/heads/research-complete' --tags
+          test "$(git rev-parse research-complete)" = c1e9bb62459bd014013d2e902cae7dd0a8ec7032
+          git worktree add --detach "${RUNNER_TEMP}/research-checkout" research-complete
+          python "${RUNNER_TEMP}/research-checkout/scripts/verify_manifest.py" "${RUNNER_TEMP}/research-checkout"
+          git fsck --full
+      - name: Publish without rewriting remote history
+        run: |
+          git push --atomic origin 'refs/heads/research-complete:refs/heads/research-complete' --tags
+          test "$(git ls-remote --refs origin refs/heads/research-complete | cut -f1)" = c1e9bb62459bd014013d2e902cae7dd0a8ec7032
