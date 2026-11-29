@@ -15,13 +15,15 @@ Reproducible computational and mathematical research on the Collatz conjecture, 
 - `SOURCE_ARCHIVE_SHA256.txt`: original source archive checksum.
 - `CONTRIBUTING.md`: publication and reproducibility requirements.
 
-The complete research history should be available on the `research-complete` branch of [the dedicated GitHub repository](https://github.com/FindPrint/FindPrint-universal-log-collatz). The existing `main` branch was initialized separately as a partial checkpoint. Do not force-push either branch. A branch or commit is considered published only after its remote ref has been verified.
+The complete research history, raw data and tests are published on [research-complete](https://github.com/FindPrint/FindPrint-universal-log-collatz/tree/research-complete). The [research-publication-v7.59 tag](https://github.com/FindPrint/FindPrint-universal-log-collatz/tree/research-publication-v7.59) identifies the verified snapshot of 36 commits and 129 tracked files. All 33 original tags resolve to the same objects as in the archival bundle. The separately initialized `main` branch holds the source-level checkpoint and all 62 recovery parts.
 
 ## Quick start
 
-Python 3.13 is the reference environment. From the repository root:
+Python 3.13 is the reference environment. Clone the research branch, then run the checks from its root.
 
 ```sh
+git clone --branch research-complete https://github.com/FindPrint/FindPrint-universal-log-collatz.git collatz-research
+cd collatz-research
 python scripts/verify_manifest.py
 python -m pip install -r requirements-statistics.txt
 python -m unittest discover -s tests -v

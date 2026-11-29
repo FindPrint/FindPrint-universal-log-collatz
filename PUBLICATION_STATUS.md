@@ -1,6 +1,8 @@
 # Publication status — v7.59
 
-This branch is the source-level checkpoint. It contains the exact available local research sources, tests, compact results, English notes and the expected full manifest. The complete Git history and all raw files are in the verified full bundle (36 commits, 33 tags, 129 files; head `c1e9bb62459bd014013d2e902cae7dd0a8ec7032`). Do not call this a complete release until the missing files and historical refs are imported. GitHub Actions is intentionally not installed on this incomplete tree. The original source archive and larger raw data remain preserved in the full bundle.
+The complete v7.59 history is published on [research-complete](https://github.com/FindPrint/FindPrint-universal-log-collatz/tree/research-complete). The [publication tag](https://github.com/FindPrint/FindPrint-universal-log-collatz/tree/research-publication-v7.59) resolves to `c1e9bb62459bd014013d2e902cae7dd0a8ec7032`. All 33 remote tag names and object IDs match the original bundle. A fresh clone of the research branch contains 36 commits and 129 tracked files. Its manifest verifies 128 file checksums, including the original source archive.
+
+Restoring the 62 recovery parts from a fresh clone of `main` reproduced the original bundle byte for byte. In the recovered checkout, all 30 regression tests passed and the independent calibration replay matched the stored v7.59 checkpoint. The historical workflow revisions used during import are also preserved on `archive/research-checkpoint-20261129` and `archive/research-checkpoint-v7.23`. [GitHub import run](https://github.com/FindPrint/FindPrint-universal-log-collatz/actions/runs/46306343186)
 
 ## Recover the archived research history
 
