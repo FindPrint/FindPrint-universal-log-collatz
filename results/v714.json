@@ -1,0 +1,21 @@
+{
+  "version": "7.14.0",
+  "checks": {
+    "j15_not_certified": true,
+    "j16_certified": true,
+    "chernoff_exact": true,
+    "Q_in_unit_interval": true,
+    "beta_between_1_and_2": true
+  },
+  "beta": "158497/100000",
+  "Q": "2366267/2500000",
+  "j0": 16,
+  "alpha": "100000/158497",
+  "first_shell_r_h": [
+    10,
+    16
+  ],
+  "delta_display_only": 0.050042098052392875,
+  "count_exponent_display_only": 0.9499579019476071,
+  "scope": "necessary non-descent constraints; not convergence"
+}
