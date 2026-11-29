@@ -1,0 +1,15 @@
+test_adversarial (test_research.ExactTests.test_adversarial) ... ok
+test_certificate (test_research.ExactTests.test_certificate) ... ok
+test_cylinders (test_research.ExactTests.test_cylinders) ... ok
+test_exact_valuation_counts (test_research.ExactTests.test_exact_valuation_counts) ... ok
+test_hybrid_counts (test_research.ExactTests.test_hybrid_counts) ... ok
+test_hybrid_saved (test_research.ExactTests.test_hybrid_saved) ... ok
+test_shell_uniformity (test_research.ExactTests.test_shell_uniformity) ... ok
+test_solver_independent (test_research.ExactTests.test_solver_independent) ... ok
+test_statistical_raw_exact (test_research.ExactTests.test_statistical_raw_exact) ... ok
+test_statistical_saved (test_research.ExactTests.test_statistical_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.684s
+
+OK

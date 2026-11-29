@@ -29,6 +29,7 @@ def run(seed=747029):
         n=rng.randrange(1,1<<128)|1; x=n;w=[]
         for i in range(64):x,k=step(x);w.append(k)
         for i,(R,M,x,t) in enumerate(lift(w),1):assert R==n%M;checks+=1
+    # Exact witness: n_i grows by > 3/2 per step over L all-one steps.
     witness_checks=0
     for L in (16,32,64,128,256,512,1024):
         n=(1<<(L+1))-1;x=n

@@ -1,0 +1,1342 @@
+{
+  "estimators": {
+    "Higuchi": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "DFA": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Katz": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Hurst": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "SampleEn": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2453,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 21,
+      "ok_diagnostics_on_gapped_series": 72,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 95,
+          "insufficient_or_constant": 1
+        },
+        "step2_local_volatility": {
+          "ok": 95,
+          "insufficient_or_constant": 1
+        },
+        "step3_hurst_drift": {
+          "ok": 88,
+          "insufficient_or_constant": 8
+        },
+        "step4_fft_spectral": {
+          "ok": 94,
+          "insufficient_or_constant": 2
+        }
+      }
+    },
+    "Petrosian": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Sevcik": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "BoxCounting": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "PermutationEntropy": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "CorrelationD2": {
+      "direct_valid": 93,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "GrassbergerProcaccia": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "InformationD1": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "LevinaBickel": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "TwoNN": {
+      "direct_valid": 94,
+      "direct_total": 96,
+      "rolling_valid": 2240,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 17,
+      "ok_diagnostics_on_gapped_series": 32,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 8,
+          "ok": 88
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 8,
+          "ok": 88
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 18,
+          "ok": 78
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 14,
+          "ok": 82
+        }
+      }
+    },
+    "PCA_Participation": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "LyapunovRosenstein": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "SpectralBeta": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "KolmogorovLZ": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "VisibilityGraph": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Danco": {
+      "direct_valid": 0,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "FisherDimension": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "LocalPCA": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "GraphCluster": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "PersistentHomology": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2571,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 9,
+      "ok_diagnostics_on_gapped_series": 36,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "MFA": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "MFDFASpectrum": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 0,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "insufficient_or_constant": 96
+        },
+        "step2_local_volatility": {
+          "insufficient_or_constant": 96
+        },
+        "step3_hurst_drift": {
+          "insufficient_or_constant": 96
+        },
+        "step4_fft_spectral": {
+          "insufficient_or_constant": 96
+        }
+      }
+    },
+    "Autocorr1": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Skewness": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    },
+    "Kurtosis": {
+      "direct_valid": 96,
+      "direct_total": 96,
+      "rolling_valid": 2592,
+      "rolling_total": 2592,
+      "trajectories_with_interior_holes": 0,
+      "ok_diagnostics_on_gapped_series": 0,
+      "diagnostics": {
+        "step1_white_noise_q5": {
+          "ok": 96
+        },
+        "step2_local_volatility": {
+          "ok": 96
+        },
+        "step3_hurst_drift": {
+          "ok": 96
+        },
+        "step4_fft_spectral": {
+          "ok": 96
+        }
+      }
+    }
+  },
+  "paired": {
+    "log_size": {
+      "Higuchi": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.13756375944074128,
+        "positive": 18,
+        "negative": 5,
+        "zero": 1,
+        "p_raw": 0.0005554248054549448,
+        "p_holm": 0.013042124397462908
+      },
+      "DFA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.05084029657382305,
+        "positive": 5,
+        "negative": 19,
+        "zero": 0,
+        "p_raw": 0.0003944622379588638,
+        "p_holm": 0.009861555948971595
+      },
+      "Katz": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.11069139020737362,
+        "positive": 18,
+        "negative": 4,
+        "zero": 2,
+        "p_raw": 0.0005450266182985319,
+        "p_holm": 0.013042124397462908
+      },
+      "Hurst": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.01361405128680071,
+        "positive": 16,
+        "negative": 6,
+        "zero": 2,
+        "p_raw": 0.0015475843095330106,
+        "p_holm": 0.022849136120588535
+      },
+      "SampleEn": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.04185399107509568,
+        "positive": 14,
+        "negative": 0,
+        "zero": 10,
+        "p_raw": 0.0009815397525216685,
+        "p_holm": 0.0195741305063411
+      },
+      "Petrosian": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.0060597156087556225,
+        "positive": 14,
+        "negative": 0,
+        "zero": 10,
+        "p_raw": 0.000978706525317055,
+        "p_holm": 0.0195741305063411
+      },
+      "Sevcik": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.05279486582827164,
+        "positive": 17,
+        "negative": 4,
+        "zero": 3,
+        "p_raw": 0.0005434218498942879,
+        "p_holm": 0.013042124397462908
+      },
+      "BoxCounting": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.022859682849456275,
+        "positive": 13,
+        "negative": 1,
+        "zero": 10,
+        "p_raw": 0.001523275741372569,
+        "p_holm": 0.022849136120588535
+      },
+      "PermutationEntropy": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.01511635950387663,
+        "positive": 13,
+        "negative": 1,
+        "zero": 10,
+        "p_raw": 0.0012250235420688657,
+        "p_holm": 0.020825400215170715
+      },
+      "CorrelationD2": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.03808907215898871,
+        "positive": 17,
+        "negative": 7,
+        "zero": 0,
+        "p_raw": 0.0031430721282958984,
+        "p_holm": 0.03659045696258545
+      },
+      "GrassbergerProcaccia": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.1448860944528198,
+        "positive": 17,
+        "negative": 7,
+        "zero": 0,
+        "p_raw": 0.002814650535583496,
+        "p_holm": 0.03659045696258545
+      },
+      "InformationD1": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.018559085303174294,
+        "positive": 13,
+        "negative": 1,
+        "zero": 10,
+        "p_raw": 0.0012250235420688657,
+        "p_holm": 0.020825400215170715
+      },
+      "LevinaBickel": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.12702635098609305,
+        "positive": 18,
+        "negative": 6,
+        "zero": 0,
+        "p_raw": 0.0003179924571215513,
+        "p_holm": 0.008903788799403437
+      },
+      "TwoNN": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.14371778170343497,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "PCA_Participation": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.0027669303632725795,
+        "positive": 16,
+        "negative": 6,
+        "zero": 2,
+        "p_raw": 0.0010249888834228409,
+        "p_holm": 0.0195741305063411
+      },
+      "LyapunovRosenstein": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.010123499319188128,
+        "positive": 9,
+        "negative": 15,
+        "zero": 0,
+        "p_raw": 0.0035042762756347656,
+        "p_holm": 0.03659045696258545
+      },
+      "SpectralBeta": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -3.3306690738754696e-16,
+        "positive": 10,
+        "negative": 13,
+        "zero": 1,
+        "p_raw": 0.5329280213285256,
+        "p_holm": 1
+      },
+      "KolmogorovLZ": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.0,
+        "positive": 3,
+        "negative": 3,
+        "zero": 18,
+        "p_raw": 0.7477301646241347,
+        "p_holm": 1
+      },
+      "VisibilityGraph": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.08922822813596243,
+        "positive": 8,
+        "negative": 16,
+        "zero": 0,
+        "p_raw": 0.10738253593444824,
+        "p_holm": 0.8590602874755859
+      },
+      "Danco": {
+        "paired_n": 0,
+        "median_gaussian_minus_arithmetic": null,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": null,
+        "p_holm": null
+      },
+      "FisherDimension": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 1.7763568394002505e-15,
+        "positive": 12,
+        "negative": 4,
+        "zero": 8,
+        "p_raw": 0.017378363446698287,
+        "p_holm": 0.1564052710202846
+      },
+      "LocalPCA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.19103561468041452,
+        "positive": 16,
+        "negative": 8,
+        "zero": 0,
+        "p_raw": 0.002827759417684622,
+        "p_holm": 0.03659045696258545
+      },
+      "GraphCluster": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.00307905420569482,
+        "positive": 9,
+        "negative": 15,
+        "zero": 0,
+        "p_raw": 0.10738253593444824,
+        "p_holm": 0.8590602874755859
+      },
+      "PersistentHomology": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.07956807540804456,
+        "positive": 20,
+        "negative": 4,
+        "zero": 0,
+        "p_raw": 0.0005675554275512695,
+        "p_holm": 0.013042124397462908
+      },
+      "MFA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -7.216449660063518e-15,
+        "positive": 11,
+        "negative": 13,
+        "zero": 0,
+        "p_raw": 0.45587432384490967,
+        "p_holm": 1
+      },
+      "MFDFASpectrum": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.38821062406160856,
+        "positive": 3,
+        "negative": 20,
+        "zero": 1,
+        "p_raw": 0.00037290847799537573,
+        "p_holm": 0.009695620427879768
+      },
+      "Autocorr1": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.0019521423751530098,
+        "positive": 4,
+        "negative": 18,
+        "zero": 2,
+        "p_raw": 0.0003537267350809889,
+        "p_holm": 0.009550621847186701
+      },
+      "Skewness": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -1.1102230246251565e-16,
+        "positive": 10,
+        "negative": 13,
+        "zero": 1,
+        "p_raw": 0.5528902101902147,
+        "p_holm": 1
+      },
+      "Kurtosis": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 2.220446049250313e-15,
+        "positive": 14,
+        "negative": 9,
+        "zero": 1,
+        "p_raw": 0.1807114976022306,
+        "p_holm": 1
+      }
+    },
+    "valuation": {
+      "Higuchi": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.006932449095371385,
+        "positive": 15,
+        "negative": 9,
+        "zero": 0,
+        "p_raw": 0.3305051326751709,
+        "p_holm": 1
+      },
+      "DFA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.010131237464275994,
+        "positive": 10,
+        "negative": 14,
+        "zero": 0,
+        "p_raw": 0.4389305114746094,
+        "p_holm": 1
+      },
+      "Katz": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.6872153772325511,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "Hurst": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.044753118485480387,
+        "positive": 15,
+        "negative": 9,
+        "zero": 0,
+        "p_raw": 0.5270590782165527,
+        "p_holm": 1
+      },
+      "SampleEn": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 1.0679375640842024,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "Petrosian": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.005292940472134022,
+        "positive": 2,
+        "negative": 21,
+        "zero": 1,
+        "p_raw": 6.339667671493707e-05,
+        "p_holm": 0.0010143468274389931
+      },
+      "Sevcik": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.006367269487851157,
+        "positive": 15,
+        "negative": 9,
+        "zero": 0,
+        "p_raw": 0.22918963432312012,
+        "p_holm": 1
+      },
+      "BoxCounting": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.0472156406678107,
+        "positive": 17,
+        "negative": 7,
+        "zero": 0,
+        "p_raw": 0.005897641181945801,
+        "p_holm": 0.07077169418334961
+      },
+      "PermutationEntropy": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.11175668846014203,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "CorrelationD2": {
+        "paired_n": 21,
+        "median_gaussian_minus_arithmetic": -1.8996766972675372,
+        "positive": 0,
+        "negative": 21,
+        "zero": 0,
+        "p_raw": 9.5367431640625e-07,
+        "p_holm": 1.811981201171875e-05
+      },
+      "GrassbergerProcaccia": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -3.218126964096406,
+        "positive": 2,
+        "negative": 22,
+        "zero": 0,
+        "p_raw": 1.049041748046875e-05,
+        "p_holm": 0.00017833709716796875
+      },
+      "InformationD1": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.39695072167250833,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "LevinaBickel": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 1.9666887127833337,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "TwoNN": {
+        "paired_n": 22,
+        "median_gaussian_minus_arithmetic": 2.054777813656903,
+        "positive": 22,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 4.76837158203125e-07,
+        "p_holm": 9.5367431640625e-06
+      },
+      "PCA_Participation": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.015116915611742998,
+        "positive": 9,
+        "negative": 15,
+        "zero": 0,
+        "p_raw": 0.15998530387878418,
+        "p_holm": 1
+      },
+      "LyapunovRosenstein": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.3118729446432762,
+        "positive": 3,
+        "negative": 21,
+        "zero": 0,
+        "p_raw": 6.556510925292969e-06,
+        "p_holm": 0.00011801719665527344
+      },
+      "SpectralBeta": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.11355873459224854,
+        "positive": 7,
+        "negative": 17,
+        "zero": 0,
+        "p_raw": 0.07872927188873291,
+        "p_holm": 0.7085634469985962
+      },
+      "KolmogorovLZ": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.109375,
+        "positive": 18,
+        "negative": 4,
+        "zero": 2,
+        "p_raw": 0.0015701992686723055,
+        "p_holm": 0.021982789761412276
+      },
+      "VisibilityGraph": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.018418311488902273,
+        "positive": 13,
+        "negative": 11,
+        "zero": 0,
+        "p_raw": 0.8115357160568237,
+        "p_holm": 1
+      },
+      "Danco": {
+        "paired_n": 0,
+        "median_gaussian_minus_arithmetic": null,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": null,
+        "p_holm": null
+      },
+      "FisherDimension": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 6.305237962580284,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "LocalPCA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.534325799233113,
+        "positive": 24,
+        "negative": 0,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "GraphCluster": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.007456141218352974,
+        "positive": 4,
+        "negative": 20,
+        "zero": 0,
+        "p_raw": 0.0001270771026611328,
+        "p_holm": 0.0019061565399169922
+      },
+      "PersistentHomology": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": 0.03269930225937945,
+        "positive": 13,
+        "negative": 11,
+        "zero": 0,
+        "p_raw": 0.5645889043807983,
+        "p_holm": 1
+      },
+      "MFA": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.12561308026907517,
+        "positive": 7,
+        "negative": 17,
+        "zero": 0,
+        "p_raw": 0.004810690879821777,
+        "p_holm": 0.0625389814376831
+      },
+      "MFDFASpectrum": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.7641970530300304,
+        "positive": 6,
+        "negative": 18,
+        "zero": 0,
+        "p_raw": 0.009575724601745605,
+        "p_holm": 0.10533297061920166
+      },
+      "Autocorr1": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.03214548453071499,
+        "positive": 10,
+        "negative": 14,
+        "zero": 0,
+        "p_raw": 0.013779282569885254,
+        "p_holm": 0.13779282569885254
+      },
+      "Skewness": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -0.9703125764808477,
+        "positive": 0,
+        "negative": 24,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      },
+      "Kurtosis": {
+        "paired_n": 24,
+        "median_gaussian_minus_arithmetic": -2.396640928935158,
+        "positive": 0,
+        "negative": 24,
+        "zero": 0,
+        "p_raw": 1.1920928955078125e-07,
+        "p_holm": 3.4570693969726562e-06
+      }
+    }
+  },
+  "correlations": {
+    "log_size": [
+      {
+        "a": "PCA_Participation",
+        "b": "Autocorr1",
+        "rho": -0.9965217391304346,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "Sevcik",
+        "rho": 0.9956521739130434,
+        "n": 24
+      },
+      {
+        "a": "Petrosian",
+        "b": "PermutationEntropy",
+        "rho": 0.8785494405624094,
+        "n": 24
+      },
+      {
+        "a": "Higuchi",
+        "b": "Sevcik",
+        "rho": 0.8782608695652172,
+        "n": 24
+      },
+      {
+        "a": "Sevcik",
+        "b": "Autocorr1",
+        "rho": -0.8713043478260868,
+        "n": 24
+      },
+      {
+        "a": "Higuchi",
+        "b": "Katz",
+        "rho": 0.8669565217391304,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "Autocorr1",
+        "rho": -0.8573913043478261,
+        "n": 24
+      },
+      {
+        "a": "Sevcik",
+        "b": "PCA_Participation",
+        "rho": 0.8547826086956521,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "PCA_Participation",
+        "rho": 0.84,
+        "n": 24
+      },
+      {
+        "a": "SampleEn",
+        "b": "Sevcik",
+        "rho": 0.8347826086956521,
+        "n": 24
+      },
+      {
+        "a": "Higuchi",
+        "b": "Autocorr1",
+        "rho": -0.8286956521739129,
+        "n": 24
+      },
+      {
+        "a": "SampleEn",
+        "b": "Autocorr1",
+        "rho": -0.8269565217391304,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "SampleEn",
+        "rho": 0.8252173913043478,
+        "n": 24
+      },
+      {
+        "a": "SampleEn",
+        "b": "PCA_Participation",
+        "rho": 0.8226086956521739,
+        "n": 24
+      },
+      {
+        "a": "Higuchi",
+        "b": "SampleEn",
+        "rho": 0.8156521739130433,
+        "n": 24
+      },
+      {
+        "a": "Higuchi",
+        "b": "PCA_Participation",
+        "rho": 0.8078260869565217,
+        "n": 24
+      },
+      {
+        "a": "PCA_Participation",
+        "b": "LocalPCA",
+        "rho": 0.8034782608695652,
+        "n": 24
+      },
+      {
+        "a": "LocalPCA",
+        "b": "Autocorr1",
+        "rho": -0.8017391304347825,
+        "n": 24
+      }
+    ],
+    "valuation": [
+      {
+        "a": "Skewness",
+        "b": "Kurtosis",
+        "rho": 0.9860869565217389,
+        "n": 24
+      },
+      {
+        "a": "Sevcik",
+        "b": "BoxCounting",
+        "rho": 0.9113043478260868,
+        "n": 24
+      },
+      {
+        "a": "Sevcik",
+        "b": "Kurtosis",
+        "rho": -0.9008695652173913,
+        "n": 24
+      },
+      {
+        "a": "Sevcik",
+        "b": "Skewness",
+        "rho": -0.8817391304347826,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "BoxCounting",
+        "rho": 0.8365217391304347,
+        "n": 24
+      },
+      {
+        "a": "BoxCounting",
+        "b": "Kurtosis",
+        "rho": -0.8339130434782607,
+        "n": 24
+      },
+      {
+        "a": "Katz",
+        "b": "Sevcik",
+        "rho": 0.8313043478260868,
+        "n": 24
+      },
+      {
+        "a": "BoxCounting",
+        "b": "Skewness",
+        "rho": -0.806086956521739,
+        "n": 24
+      }
+    ]
+  },
+  "scope": "Within-orbit paired perturbation sensitivity, not independent populations; Holm within each flux (29 slots); correlations exploratory only.",
+  "source_sha256": "23e1ecdb1ed0804d348ab5baebf55bcfdc3efc297d9a83b0ca174b81bcaa5d14"
+}

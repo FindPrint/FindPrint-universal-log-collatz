@@ -1,0 +1,4 @@
+# Preserve archived bytes and SHA-256 values across Windows and Unix checkouts.
+* -text
+*.zip binary
+*.bundle binary

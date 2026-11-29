@@ -1,0 +1,192 @@
+{
+  "version": "7.21.0",
+  "seed": 721029,
+  "r": 128,
+  "bits": 512,
+  "exhaustive": {
+    "bits": 13,
+    "r": 4,
+    "residues": 4096,
+    "words": 495,
+    "certified": 3797,
+    "censored": 299
+  },
+  "results": [
+    {
+      "mode": "uniform_residue",
+      "paths": 4096,
+      "accepted": 4096,
+      "censored": 0,
+      "mean_valuation": 2.000234603881836,
+      "valuation_histogram": {
+        "1": 262212,
+        "2": 131008,
+        "3": 65464,
+        "4": 32903,
+        "5": 16354,
+        "6": 8190,
+        "7": 4033,
+        "8": 2009,
+        "9": 1052,
+        "10": 511,
+        "11": 270,
+        "12": 122,
+        "13": 84,
+        "14": 35,
+        "15": 19,
+        "16": 12,
+        "17": 4,
+        "18": 3,
+        "19": 1,
+        "20": 1,
+        "22": 1
+      },
+      "horizons": [
+        {
+          "r": 1,
+          "prefix_hits": 2044,
+          "terminal_hits": 2044,
+          "exact_prefix_probability": 0.5,
+          "exact_terminal_probability": 0.5
+        },
+        {
+          "r": 2,
+          "prefix_hits": 1533,
+          "terminal_hits": 2020,
+          "exact_prefix_probability": 0.375,
+          "exact_terminal_probability": 0.5
+        },
+        {
+          "r": 4,
+          "prefix_hits": 832,
+          "terminal_hits": 1358,
+          "exact_prefix_probability": 0.203125,
+          "exact_terminal_probability": 0.34375
+        },
+        {
+          "r": 8,
+          "prefix_hits": 356,
+          "terminal_hits": 809,
+          "exact_prefix_probability": 0.089599609375,
+          "exact_terminal_probability": 0.19384765625
+        },
+        {
+          "r": 16,
+          "prefix_hits": 120,
+          "terminal_hits": 437,
+          "exact_prefix_probability": 0.030916154384613037,
+          "exact_terminal_probability": 0.11476147174835205
+        },
+        {
+          "r": 32,
+          "prefix_hits": 20,
+          "terminal_hits": 123,
+          "exact_prefix_probability": 0.005927348143110578,
+          "exact_terminal_probability": 0.03245432353613609
+        },
+        {
+          "r": 64,
+          "prefix_hits": 2,
+          "terminal_hits": 19,
+          "exact_prefix_probability": 0.00044811700279280217,
+          "exact_terminal_probability": 0.004667524060322401
+        },
+        {
+          "r": 128,
+          "prefix_hits": 0,
+          "terminal_hits": 1,
+          "exact_prefix_probability": 5.317571483255767e-06,
+          "exact_terminal_probability": 8.861799003413109e-05
+        }
+      ]
+    },
+    {
+      "mode": "geometric_realized",
+      "paths": 4096,
+      "accepted": 4096,
+      "censored": 0,
+      "mean_valuation": 2.0013275146484375,
+      "valuation_histogram": {
+        "1": 261656,
+        "2": 131409,
+        "3": 65531,
+        "4": 32986,
+        "5": 16416,
+        "6": 8072,
+        "7": 4135,
+        "8": 2027,
+        "9": 1013,
+        "10": 511,
+        "11": 273,
+        "12": 131,
+        "13": 78,
+        "14": 20,
+        "15": 14,
+        "16": 5,
+        "17": 2,
+        "18": 6,
+        "19": 2,
+        "22": 1
+      },
+      "horizons": [
+        {
+          "r": 1,
+          "prefix_hits": 2007,
+          "terminal_hits": 2007,
+          "exact_prefix_probability": 0.5,
+          "exact_terminal_probability": 0.5
+        },
+        {
+          "r": 2,
+          "prefix_hits": 1522,
+          "terminal_hits": 2030,
+          "exact_prefix_probability": 0.375,
+          "exact_terminal_probability": 0.5
+        },
+        {
+          "r": 4,
+          "prefix_hits": 842,
+          "terminal_hits": 1425,
+          "exact_prefix_probability": 0.203125,
+          "exact_terminal_probability": 0.34375
+        },
+        {
+          "r": 8,
+          "prefix_hits": 378,
+          "terminal_hits": 831,
+          "exact_prefix_probability": 0.089599609375,
+          "exact_terminal_probability": 0.19384765625
+        },
+        {
+          "r": 16,
+          "prefix_hits": 126,
+          "terminal_hits": 474,
+          "exact_prefix_probability": 0.030916154384613037,
+          "exact_terminal_probability": 0.11476147174835205
+        },
+        {
+          "r": 32,
+          "prefix_hits": 28,
+          "terminal_hits": 134,
+          "exact_prefix_probability": 0.005927348143110578,
+          "exact_terminal_probability": 0.03245432353613609
+        },
+        {
+          "r": 64,
+          "prefix_hits": 2,
+          "terminal_hits": 22,
+          "exact_prefix_probability": 0.00044811700279280217,
+          "exact_terminal_probability": 0.004667524060322401
+        },
+        {
+          "r": 128,
+          "prefix_hits": 0,
+          "terminal_hits": 1,
+          "exact_prefix_probability": 5.317571483255767e-06,
+          "exact_terminal_probability": 8.861799003413109e-05
+        }
+      ]
+    }
+  ],
+  "scope": "IID geometric law is exact on uniform 2-adic odd residues; finite sample censored if bit budget exhausted. Not a law for arbitrary positive-integer orbits, nor a convergence proof."
+}

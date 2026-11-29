@@ -4,19 +4,55 @@
   "longest_observed_capped": 12,
   "repeat_ledger_sha256": "6e64e964285eaf52bc84ac373861067f695f416af3b3f498741fab38b6c0a2e1",
   "stabilization": [
-    {"bits":16,"starts":128,"min":3,"max":12,"mean":8.046875},
-    {"bits":32,"starts":128,"min":10,"max":21,"mean":15.859375},
-    {"bits":64,"starts":128,"min":23,"max":44,"mean":32.46875},
-    {"bits":128,"starts":128,"min":51,"max":83,"mean":64.703125},
-    {"bits":256,"starts":128,"min":105,"max":147,"mean":128.265625},
-    {"bits":512,"starts":128,"min":222,"max":280,"mean":255.5390625}
+    {
+      "bits": 16,
+      "starts": 128,
+      "min": 3,
+      "max": 12,
+      "mean": 8.046875
+    },
+    {
+      "bits": 32,
+      "starts": 128,
+      "min": 10,
+      "max": 21,
+      "mean": 15.859375
+    },
+    {
+      "bits": 64,
+      "starts": 128,
+      "min": 23,
+      "max": 44,
+      "mean": 32.46875
+    },
+    {
+      "bits": 128,
+      "starts": 128,
+      "min": 51,
+      "max": 83,
+      "mean": 64.703125
+    },
+    {
+      "bits": 256,
+      "starts": 128,
+      "min": 105,
+      "max": 147,
+      "mean": 128.265625
+    },
+    {
+      "bits": 512,
+      "starts": 128,
+      "min": 222,
+      "max": 280,
+      "mean": 255.5390625
+    }
   ],
   "finite_descent": {
-    "limit_exclusive":1048576,
-    "starts":524287,
-    "unresolved":[],
-    "maximum_first_descent":115,
-    "hardest":1027431,
-    "ledger_sha256":"94f51f2079e698f0942224364ae5ccbf776557d3211515b29e69e23c9d882944"
+    "limit_exclusive": 1048576,
+    "starts": 524287,
+    "unresolved": [],
+    "maximum_first_descent": 115,
+    "hardest": 1027431,
+    "ledger_sha256": "94f51f2079e698f0942224364ae5ccbf776557d3211515b29e69e23c9d882944"
   }
 }

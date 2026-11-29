@@ -1,10 +1,13 @@
-"""Optional DANCo adapter. Calibration reuse must be validated with the real backend."""
+"""Opt-in true DANCo backend with bounded, process-local calibration cache.
+Never impute or substitute another estimator. Backend test doubles are not validation.
+"""
 from collections import OrderedDict,Counter
 from copy import deepcopy
 from dataclasses import dataclass
 from importlib.metadata import version
 import math,time,json
 import numpy as np
+
 @dataclass(frozen=True)
 class Config:
     dimension:int=5
@@ -15,6 +18,7 @@ class Config:
     include_in_tlog:bool=False
     def __post_init__(self):
         if self.dimension<2 or self.tau<1 or self.k<2 or self.cache_size<0:raise ValueError('invalid DANCo configuration')
+
 class Danco:
     def __init__(self, config=Config(), backend=None):
         self.config=config;self.cache=OrderedDict();self.status=Counter();self.times=[]
@@ -53,7 +57,11 @@ class Danco:
         if not np.isfinite(x).all():return self.invalid('nonfinite')
         n=len(x)-(c.dimension-1)*c.tau
         return self.cloud(np.column_stack([x[i*c.tau:i*c.tau+n] for i in range(c.dimension)]))
+
 def enable(module,config=Config(),backend=None):
+    """Activate on an isolated loaded legacy module; no source rewrite.
+    Keep DANCo outside the inherited T_log dimension composite by default.
+    """
     estimator=Danco(config,backend)
     def est_danco_enabled(x):return estimator.series(x)
     if sum(n=='Danco' for n,_,_ in module.ESTIMATORS)!=1:raise ValueError('unexpected legacy registry')
@@ -64,6 +72,7 @@ def enable(module,config=Config(),backend=None):
     module.UNIQUE_DIMENSION_NAMES={n for n,_,d in module.UNIQUE_ESTIMATORS if d}
     assert len(module.ESTIMATORS)==29
     return estimator
+
 def benchmark(seed=740024):
     rng=np.random.default_rng(seed);cold=Danco(Config(seed=seed,cache_size=0));warm=Danco(Config(seed=seed));rows=[]
     for N in (64,128,512):

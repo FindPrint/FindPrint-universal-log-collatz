@@ -1,0 +1,1418 @@
+{
+  "normal_overlap": {
+    "series": 8,
+    "elapsed_seconds": 5.819474368000556,
+    "estimators": {
+      "Higuchi": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "DFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 4,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Katz": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Hurst": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SampleEn": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Petrosian": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Sevcik": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "BoxCounting": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PermutationEntropy": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "CorrelationD2": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GrassbergerProcaccia": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "InformationD1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LevinaBickel": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "TwoNN": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PCA_Participation": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LyapunovRosenstein": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SpectralBeta": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "KolmogorovLZ": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "VisibilityGraph": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 4,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Danco": {
+        "finite": 0,
+        "total": 192,
+        "q5_valid": 0,
+        "q5_flagged": 0,
+        "strict_valid": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "FisherDimension": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LocalPCA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GraphCluster": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PersistentHomology": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFDFASpectrum": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Autocorr1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Skewness": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Kurtosis": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "normal_disjoint": {
+    "series": 8,
+    "elapsed_seconds": 6.02522934100034,
+    "estimators": {
+      "Higuchi": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "DFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Katz": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Hurst": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SampleEn": {
+        "finite": 191,
+        "total": 192,
+        "q5_valid": 7,
+        "q5_flagged": 1,
+        "strict_valid": [
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "Petrosian": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Sevcik": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "BoxCounting": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PermutationEntropy": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "CorrelationD2": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GrassbergerProcaccia": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "InformationD1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LevinaBickel": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "TwoNN": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PCA_Participation": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LyapunovRosenstein": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SpectralBeta": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "KolmogorovLZ": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "VisibilityGraph": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Danco": {
+        "finite": 0,
+        "total": 192,
+        "q5_valid": 0,
+        "q5_flagged": 0,
+        "strict_valid": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "FisherDimension": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LocalPCA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GraphCluster": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PersistentHomology": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFDFASpectrum": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Autocorr1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Skewness": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Kurtosis": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "geometric_overlap": {
+    "series": 8,
+    "elapsed_seconds": 6.466769388999637,
+    "estimators": {
+      "Higuchi": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 5,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "DFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Katz": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Hurst": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SampleEn": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Petrosian": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Sevcik": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "BoxCounting": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PermutationEntropy": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "CorrelationD2": {
+        "finite": 152,
+        "total": 192,
+        "q5_valid": 5,
+        "q5_flagged": 4,
+        "strict_valid": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "GrassbergerProcaccia": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 5,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "InformationD1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LevinaBickel": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 5,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "TwoNN": {
+        "finite": 119,
+        "total": 192,
+        "q5_valid": 1,
+        "q5_flagged": 1,
+        "strict_valid": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "PCA_Participation": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 6,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LyapunovRosenstein": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 3,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SpectralBeta": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "KolmogorovLZ": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 4,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "VisibilityGraph": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 5,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Danco": {
+        "finite": 0,
+        "total": 192,
+        "q5_valid": 0,
+        "q5_flagged": 0,
+        "strict_valid": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "FisherDimension": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LocalPCA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GraphCluster": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PersistentHomology": {
+        "finite": 187,
+        "total": 192,
+        "q5_valid": 6,
+        "q5_flagged": 2,
+        "strict_valid": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "MFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFDFASpectrum": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Autocorr1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 7,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Skewness": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Kurtosis": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 8,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "geometric_disjoint": {
+    "series": 8,
+    "elapsed_seconds": 6.26770391700029,
+    "estimators": {
+      "Higuchi": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "DFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Katz": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Hurst": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SampleEn": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Petrosian": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Sevcik": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "BoxCounting": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PermutationEntropy": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "CorrelationD2": {
+        "finite": 184,
+        "total": 192,
+        "q5_valid": 6,
+        "q5_flagged": 2,
+        "strict_valid": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "GrassbergerProcaccia": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "InformationD1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LevinaBickel": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "TwoNN": {
+        "finite": 146,
+        "total": 192,
+        "q5_valid": 0,
+        "q5_flagged": 0,
+        "strict_valid": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "PCA_Participation": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LyapunovRosenstein": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "SpectralBeta": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "KolmogorovLZ": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "VisibilityGraph": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Danco": {
+        "finite": 0,
+        "total": 192,
+        "q5_valid": 0,
+        "q5_flagged": 0,
+        "strict_valid": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "FisherDimension": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "LocalPCA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "GraphCluster": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "PersistentHomology": {
+        "finite": 188,
+        "total": 192,
+        "q5_valid": 6,
+        "q5_flagged": 0,
+        "strict_valid": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "MFA": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 2,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "MFDFASpectrum": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Autocorr1": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 0,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Skewness": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Kurtosis": {
+        "finite": 192,
+        "total": 192,
+        "q5_valid": 8,
+        "q5_flagged": 1,
+        "strict_valid": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  }
+}

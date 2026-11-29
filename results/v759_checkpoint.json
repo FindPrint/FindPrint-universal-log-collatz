@@ -1,0 +1,388 @@
+{
+  "alpha": 0.05,
+  "fit": 8,
+  "calibration": 24,
+  "holdout": 8,
+  "groups": {
+    "2": {
+      "total": [
+        58,
+        58,
+        58,
+        58
+      ],
+      "legacy_valid": [
+        56,
+        56,
+        56,
+        56
+      ],
+      "legacy_q5_flag": 51,
+      "valid": [
+        56,
+        56,
+        56,
+        56
+      ],
+      "flag": [
+        3,
+        6,
+        5,
+        4
+      ]
+    },
+    "3": {
+      "total": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "legacy_valid": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "legacy_q5_flag": 0,
+      "valid": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flag": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "total": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "legacy_valid": [
+        22,
+        22,
+        21,
+        21
+      ],
+      "legacy_q5_flag": 10,
+      "valid": [
+        22,
+        22,
+        21,
+        21
+      ],
+      "flag": [
+        5,
+        3,
+        4,
+        5
+      ]
+    },
+    "5": {
+      "total": [
+        58,
+        58,
+        58,
+        58
+      ],
+      "legacy_valid": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "legacy_q5_flag": 19,
+      "valid": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "flag": [
+        40,
+        2,
+        26,
+        24
+      ]
+    },
+    "0": {
+      "total": [
+        232,
+        232,
+        232,
+        232
+      ],
+      "legacy_valid": [
+        224,
+        224,
+        224,
+        224
+      ],
+      "legacy_q5_flag": 188,
+      "valid": [
+        224,
+        224,
+        224,
+        224
+      ],
+      "flag": [
+        5,
+        9,
+        6,
+        10
+      ]
+    },
+    "1": {
+      "total": [
+        232,
+        232,
+        232,
+        232
+      ],
+      "legacy_valid": [
+        214,
+        214,
+        214,
+        214
+      ],
+      "legacy_q5_flag": 171,
+      "valid": [
+        208,
+        208,
+        208,
+        208
+      ],
+      "flag": [
+        5,
+        13,
+        4,
+        9
+      ]
+    }
+  },
+  "window_paths": 102,
+  "rolling_slots": 70992,
+  "rolling_finite": 65440,
+  "legacy_diagnostics": 11832,
+  "benchmark": {
+    "series": 200,
+    "slots": 5800,
+    "finite": 4287,
+    "individual": {
+      "Higuchi": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.0000000000000004,
+        "iid_512": 2.0003466680264816
+      },
+      "DFA": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 2.0795367576036328,
+        "iid_512": 0.5986851248635485
+      },
+      "Katz": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.0,
+        "iid_512": 5.151086612610419
+      },
+      "Hurst": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.003213054924679,
+        "iid_512": 0.5249488091778092
+      },
+      "SampleEn": {
+        "finite": 158,
+        "constant_512": null,
+        "ramp_512": -0.001903409496944609,
+        "iid_512": 2.1544045798317084
+      },
+      "Petrosian": {
+        "finite": 120,
+        "constant_512": null,
+        "ramp_512": null,
+        "iid_512": 1.0388151196003739
+      },
+      "Sevcik": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.050014106574098,
+        "iid_512": 1.6431408858981822
+      },
+      "BoxCounting": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.1207237102548073,
+        "iid_512": 1.8256335628750302
+      },
+      "PermutationEntropy": {
+        "finite": 200,
+        "constant_512": 0.0,
+        "ramp_512": 0.0,
+        "iid_512": 0.9979182195547325
+      },
+      "CorrelationD2": {
+        "finite": 125,
+        "constant_512": null,
+        "ramp_512": 0.9086862818056323,
+        "iid_512": 1.5569950259333911
+      },
+      "GrassbergerProcaccia": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": 1.0075869745885027,
+        "iid_512": 2.5564843074796832
+      },
+      "InformationD1": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": 1.0048411248520124,
+        "iid_512": 1.5346469240664147
+      },
+      "LevinaBickel": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.2423015732737586,
+        "iid_512": 2.0888843402172066
+      },
+      "TwoNN": {
+        "finite": 156,
+        "constant_512": null,
+        "ramp_512": 1.5922982668821881,
+        "iid_512": 2.057563106112684
+      },
+      "PCA_Participation": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.0,
+        "iid_512": 2.988730308378718
+      },
+      "LyapunovRosenstein": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": -0.0006233964697378296,
+        "iid_512": -0.0003044627336168046
+      },
+      "SpectralBeta": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.7907635439108989,
+        "iid_512": 0.026188426873761807
+      },
+      "KolmogorovLZ": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 0.052734375,
+        "iid_512": 1.0986328125
+      },
+      "VisibilityGraph": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 3.035610191405355,
+        "iid_512": 3.320831608929516
+      },
+      "Danco": {
+        "finite": 0,
+        "constant_512": null,
+        "ramp_512": null,
+        "iid_512": null
+      },
+      "FisherDimension": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 16.000000000000007,
+        "iid_512": 9.899040569294698
+      },
+      "LocalPCA": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.0000000000000002,
+        "iid_512": 3.978354004330394
+      },
+      "GraphCluster": {
+        "finite": 200,
+        "constant_512": 0.5055555555555556,
+        "ramp_512": 0.6820874594052344,
+        "iid_512": 0.6994480411940913
+      },
+      "PersistentHomology": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": null,
+        "iid_512": 1.8549645129299674
+      },
+      "MFA": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": 0.0,
+        "iid_512": 0.14349310592980968
+      },
+      "MFDFASpectrum": {
+        "finite": 128,
+        "constant_512": null,
+        "ramp_512": 20.0445366273823,
+        "iid_512": 5.544534274419388
+      },
+      "Autocorr1": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": 1.0,
+        "iid_512": 0.005666616406654442
+      },
+      "Skewness": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": -5.551115123125783e-16,
+        "iid_512": 0.029745777629353425
+      },
+      "Kurtosis": {
+        "finite": 160,
+        "constant_512": null,
+        "ramp_512": -1.2000091553083623,
+        "iid_512": 0.16463390518807675
+      }
+    }
+  },
+  "arithmetic": {
+    "checks": 260096,
+    "starts": 896,
+    "finite_starts": 65535,
+    "certificate_at_first_descent": 65532,
+    "gaps": [
+      {
+        "n": 27,
+        "r": 37,
+        "K": 59,
+        "endpoint": 23
+      },
+      {
+        "n": 31,
+        "r": 35,
+        "K": 56,
+        "endpoint": 23
+      },
+      {
+        "n": 63,
+        "r": 34,
+        "K": 54,
+        "endpoint": 61
+      }
+    ],
+    "unresolved": []
+  },
+  "raw_sha256": {
+    "results/v750_calibration.jsonl": "fb00aa1f62a936d26a49a30db4a11936f539b6d9739e08c77d57fbf8638bd191",
+    "results/v751_extra.jsonl": "70006d8ef799ccf862d8d46baac250a4af69026b4cbb4a4e5bf4a6cee25a58ed",
+    "results/v752_755.jsonl": "223193340303ba1355416cab64b1fbac3dc6b204c8fa1319d8069ce84db891b7",
+    "results/v756_758.json": "e0a9cac591ae0d8561247f1e23422d3777865c7d8fc85cecaef11a5b1319f96c"
+  }
+}

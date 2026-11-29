@@ -1,0 +1,215 @@
+{
+  "seed": 756029,
+  "bit_checks": 260096,
+  "bit_stats": [
+    {
+      "bits": 16,
+      "starts": 128,
+      "mean_stabilization": 7.921875,
+      "max_stabilization": 12,
+      "mean_positive_jumps": 5.9921875
+    },
+    {
+      "bits": 32,
+      "starts": 128,
+      "mean_stabilization": 16.015625,
+      "max_stabilization": 24,
+      "mean_positive_jumps": 11.3125
+    },
+    {
+      "bits": 64,
+      "starts": 128,
+      "mean_stabilization": 31.7421875,
+      "max_stabilization": 44,
+      "mean_positive_jumps": 21.59375
+    },
+    {
+      "bits": 128,
+      "starts": 128,
+      "mean_stabilization": 63.8203125,
+      "max_stabilization": 79,
+      "mean_positive_jumps": 43.09375
+    },
+    {
+      "bits": 256,
+      "starts": 128,
+      "mean_stabilization": 127.5625,
+      "max_stabilization": 143,
+      "mean_positive_jumps": 85.75
+    },
+    {
+      "bits": 512,
+      "starts": 128,
+      "mean_stabilization": 256.484375,
+      "max_stabilization": 284,
+      "mean_positive_jumps": 171.125
+    },
+    {
+      "bits": 1024,
+      "starts": 128,
+      "mean_stabilization": 511.796875,
+      "max_stabilization": 568,
+      "mean_positive_jumps": 342.7578125
+    }
+  ],
+  "finite_descent": {
+    "limit": 131072,
+    "unresolved": [],
+    "gaps": [
+      {
+        "n": 27,
+        "r": 37,
+        "K": 59,
+        "endpoint": 23
+      },
+      {
+        "n": 31,
+        "r": 35,
+        "K": 56,
+        "endpoint": 23
+      },
+      {
+        "n": 63,
+        "r": 34,
+        "K": 54,
+        "endpoint": 61
+      }
+    ],
+    "shells": {
+      "1": {
+        "n": 1,
+        "certificate_at_first_descent": 1,
+        "max_first_descent": 2,
+        "first_gap": null
+      },
+      "2": {
+        "n": 2,
+        "certificate_at_first_descent": 2,
+        "max_first_descent": 4,
+        "first_gap": null
+      },
+      "3": {
+        "n": 4,
+        "certificate_at_first_descent": 4,
+        "max_first_descent": 4,
+        "first_gap": null
+      },
+      "4": {
+        "n": 8,
+        "certificate_at_first_descent": 6,
+        "max_first_descent": 37,
+        "first_gap": {
+          "n": 27,
+          "r": 37,
+          "K": 59,
+          "endpoint": 23
+        }
+      },
+      "5": {
+        "n": 16,
+        "certificate_at_first_descent": 15,
+        "max_first_descent": 34,
+        "first_gap": {
+          "n": 63,
+          "r": 34,
+          "K": 54,
+          "endpoint": 61
+        }
+      },
+      "6": {
+        "n": 32,
+        "certificate_at_first_descent": 32,
+        "max_first_descent": 32,
+        "first_gap": null
+      },
+      "7": {
+        "n": 64,
+        "certificate_at_first_descent": 64,
+        "max_first_descent": 25,
+        "first_gap": null
+      },
+      "8": {
+        "n": 128,
+        "certificate_at_first_descent": 128,
+        "max_first_descent": 25,
+        "first_gap": null
+      },
+      "9": {
+        "n": 256,
+        "certificate_at_first_descent": 256,
+        "max_first_descent": 51,
+        "first_gap": null
+      },
+      "10": {
+        "n": 512,
+        "certificate_at_first_descent": 512,
+        "max_first_descent": 51,
+        "first_gap": null
+      },
+      "11": {
+        "n": 1024,
+        "certificate_at_first_descent": 1024,
+        "max_first_descent": 50,
+        "first_gap": null
+      },
+      "12": {
+        "n": 2048,
+        "certificate_at_first_descent": 2048,
+        "max_first_descent": 48,
+        "first_gap": null
+      },
+      "13": {
+        "n": 4096,
+        "certificate_at_first_descent": 4096,
+        "max_first_descent": 66,
+        "first_gap": null
+      },
+      "14": {
+        "n": 8192,
+        "certificate_at_first_descent": 8192,
+        "max_first_descent": 51,
+        "first_gap": null
+      },
+      "15": {
+        "n": 16384,
+        "certificate_at_first_descent": 16384,
+        "max_first_descent": 85,
+        "first_gap": null
+      },
+      "16": {
+        "n": 32768,
+        "certificate_at_first_descent": 32768,
+        "max_first_descent": 78,
+        "first_gap": null
+      }
+    }
+  },
+  "witnesses": [
+    {
+      "bits": 17,
+      "expansive_steps": 16,
+      "next_valuation": 2
+    },
+    {
+      "bits": 65,
+      "expansive_steps": 64,
+      "next_valuation": 2
+    },
+    {
+      "bits": 257,
+      "expansive_steps": 256,
+      "next_valuation": 2
+    },
+    {
+      "bits": 1025,
+      "expansive_steps": 1024,
+      "next_valuation": 2
+    },
+    {
+      "bits": 4097,
+      "expansive_steps": 4096,
+      "next_valuation": 2
+    }
+  ],
+  "scope": "Bit budget identities are exact but tautological for known positive starts. Finite certificate is sufficient, not a global descent proof."
+}

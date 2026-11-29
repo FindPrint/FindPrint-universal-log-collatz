@@ -1,0 +1,12 @@
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
