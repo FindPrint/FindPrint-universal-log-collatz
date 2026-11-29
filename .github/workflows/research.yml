@@ -12,3 +12,7 @@ jobs:
       - run: python -m collatz.reproduce_exact
       - run: python -m collatz.v720
       - run: git diff --exit-code -- results/v714.json results/v715.json results/v716.json results/v717.json results/v720.json results/v720_small.json
+      - run: python -m collatz.v721
+      - run: python -m collatz.v722
+      - run: python -m collatz.v723
+      - run: git diff --exit-code -- results/v721.json results/v721_paths.jsonl results/v722.json results/v723.json

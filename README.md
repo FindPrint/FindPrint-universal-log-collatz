@@ -1,4 +1,4 @@
-# UNIVERSAL_LOG — Collatz, continuation v7.14–v7.20
+# UNIVERSAL_LOG — Collatz, continuation v7.14–v7.23
 Extension modulaire indépendante du moteur universel v7.13, dont une copie intacte est dans `legacy/`. L'archive originale n'a pas été modifiée; son SHA256 est fourni. Chaque étape a un commit/tag local. Aucune revendication de résolution de Collatz, d'originalité bibliographique ou de preuve formelle compilée.
 
 ## Exécution (depuis la racine)
@@ -32,3 +32,28 @@ Les fichiers `notes/` distinguent les démonstrations, les expériences, les lim
 
 ## Publication Git
 La création de la branche distante `research/collatz-v7.14-v7.17-20261129` dans `FindPrint/universal-log-research` a renvoyé HTTP 403 de l'intégration. Aucun fichier distant modifié. L'historique est autonome: le bundle peut être cloné puis poussé vers une **nouvelle branche** ou un nouveau dépôt. Ne pas fusionner automatiquement l'historique autonome à main.
+
+## Continuation v7.21–v7.23
+- v7.21 : deux modèles nuls arithmétiques; 8192 préfixes de 128 valuations; graines et mots bruts.
+- v7.22 : composition exacte, 2000 contrôles et 800 énumérations finies; obstruction des cylindres imbriqués.
+- v7.23 : borne entière sur le minimum des cycles de longueur donnée, conditionnée au certificat v7.20; 512 longueurs accélérées exclues pour les cycles non triviaux. Critère de stabilisation des résidus.
+
+```sh
+python -m collatz.v721
+python -m collatz.v722
+python -m collatz.v723
+python -m unittest discover -s tests -v
+```
+
+Les nouveaux artefacts sont déterministes dans l'environnement testé; les fichiers JSON de probabilités contiennent des approximations d'affichage. Les tests vérifient indépendamment les 8192 mots de valuations. Le modèle nul arithmétique n'est pas encore intégré aux 29 estimateurs et aux quatre diagnostics; DANCo et Lean restent à terminer.
+
+## Nouveau dépôt dédié
+Nom proposé : `FindPrint/universal-log-collatz`. Nouvelle tentative de création de branche sur le dépôt existant : HTTP 403. L'intégration ne propose pas la création de dépôts. Aucun dépôt distant n'a été créé. Pour publier, créer un dépôt vide (sans README, licence ni .gitignore initial) sur https://github.com/new puis cloner le bundle et pousser tous les tags :
+
+```powershell
+git clone UNIVERSAL_LOG_COLLATZ_v7.14-v7.23.git.bundle universal-log-collatz
+cd universal-log-collatz
+git branch -M main
+git remote set-url origin https://github.com/FindPrint/universal-log-collatz.git
+git push -u origin main --tags
+```
