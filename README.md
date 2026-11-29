@@ -68,6 +68,8 @@ The v7.50–v7.51 calibration uses independent fit/calibration/holdout cohorts a
 
 ## Full-history publication
 
+To recover v7.59 from a checkout of `main`, run `python transport/restore_bundle.py`. The restoration and verification commands are in [PUBLICATION_STATUS.md](PUBLICATION_STATUS.md#recover-the-archived-research-history).
+
 The portable Git bundle includes all research commits, tags, raw data, tests and the original source archive. To publish it without rewriting the existing remote history, use the publication script from the downloaded bundle or its accompanying standalone copy:
 
 ```sh
