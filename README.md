@@ -73,3 +73,6 @@ python -m collatz.v736_danco --paths 24 --workers 2 --danco
 ```
 
 DANCo is not yet validated with the actual backend. Lean drafts remain uncompiled. The statistical runs are descriptive and use paired perturbations; no universal proof. Raw v7.36 results are in `results/v736.jsonl`.
+
+## v7.44–v7.49 — estimator audit and canonical lifting
+See `notes/v744_749.md` for results, limitations, and reproduction commands. Raw new experiments are retained in `results/v745_controls.jsonl`, `results/v746_cohorts.jsonl`, `results/v748_real_null.jsonl`. Actual DANCo remains blocked by dependency availability and duplicate embeddings; no fabricated estimate. No changes to legacy core. Remote commits may contain only a subset of local artifacts.

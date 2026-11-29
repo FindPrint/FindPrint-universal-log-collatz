@@ -1,0 +1,85 @@
+{
+  "duplicate_embedding": {
+    "arithmetic/valuation": {
+      "full": 16,
+      "full_duplicate": 16,
+      "windows": 384,
+      "window_duplicate": 384
+    },
+    "realized_shuffle/valuation": {
+      "full": 16,
+      "full_duplicate": 16,
+      "windows": 384,
+      "window_duplicate": 382
+    },
+    "gaussian/valuation": {
+      "full": 16,
+      "full_duplicate": 0,
+      "windows": 384,
+      "window_duplicate": 0
+    },
+    "arithmetic/log_size": {
+      "full": 16,
+      "full_duplicate": 0,
+      "windows": 384,
+      "window_duplicate": 0
+    },
+    "realized_shuffle/log_size": {
+      "full": 16,
+      "full_duplicate": 0,
+      "windows": 384,
+      "window_duplicate": 0
+    },
+    "gaussian/log_size": {
+      "full": 16,
+      "full_duplicate": 0,
+      "windows": 384,
+      "window_duplicate": 0
+    }
+  },
+  "dimension_diagnostics": {
+    "CorrelationD2": {
+      "n": 90,
+      "embedding_reference": 2,
+      "above_reference": 26,
+      "maximum": 12.522119986062565
+    },
+    "GrassbergerProcaccia": {
+      "n": 96,
+      "embedding_reference": 4,
+      "above_reference": 24,
+      "maximum": 15.962327343084223
+    },
+    "InformationD1": {
+      "n": 96,
+      "embedding_reference": 2,
+      "above_reference": 0,
+      "maximum": 1.7119724621691963
+    },
+    "LevinaBickel": {
+      "n": 96,
+      "embedding_reference": 2,
+      "above_reference": 14,
+      "maximum": 2.2130716677055964
+    },
+    "TwoNN": {
+      "n": 90,
+      "embedding_reference": 2,
+      "above_reference": 14,
+      "maximum": 2.357562713245694
+    },
+    "PCA_Participation": {
+      "n": 96,
+      "embedding_reference": 3,
+      "above_reference": 0,
+      "maximum": 2.999784367500178
+    },
+    "LocalPCA": {
+      "n": 96,
+      "embedding_reference": 5,
+      "above_reference": 0,
+      "maximum": 3.9912467255310236
+    }
+  },
+  "scope": "Finite sample estimates may exceed embedding reference; flag for interpretation, do not truncate or silently exclude. Duplicate delay vectors imply current DANCo adapter rejects the cloud. No backend run claimed."
+}
