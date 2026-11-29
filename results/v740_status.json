@@ -1,0 +1,10 @@
+{
+  "backend": "scikit-dimension",
+  "status": "dependency_unavailable",
+  "install_attempts": 3,
+  "real_benchmark_executed": false,
+  "mock_cache_registry_tests": "passed",
+  "lean_status": "uncompiled",
+  "legacy_sha256": "50e99c88093a5fc0edbed4bbd140b6d591f219977250e6a010fe2321390f54df",
+  "raw_v736_sha256": "23e1ecdb1ed0804d348ab5baebf55bcfdc3efc297d9a83b0ca174b81bcaa5d14"
+}

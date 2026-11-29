@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/data/collatz_research_continuation/collatz/v740_danco.py", line 85, in <module>
+    if __name__=='__main__':print(json.dumps(benchmark(),indent=2,allow_nan=False))
+                                             ~~~~~~~~~^^
+  File "/mnt/data/collatz_research_continuation/collatz/v740_danco.py", line 77, in benchmark
+    rng=np.random.default_rng(seed);cold=Danco(Config(seed=seed,cache_size=0));warm=Danco(Config(seed=seed));rows=[]
+                                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/collatz_research_continuation/collatz/v740_danco.py", line 26, in __init__
+    from skdim.id import DANCo
+ModuleNotFoundError: No module named 'skdim'

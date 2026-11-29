@@ -57,3 +57,19 @@ git branch -M main
 git remote set-url origin https://github.com/FindPrint/universal-log-collatz.git
 git push -u origin main --tags
 ```
+
+## Continuation v7.24–v7.40
+See `notes/v724_726.md`, `notes/v727_730.md`, `notes/v731_740.md`. The actual remote is https://github.com/FindPrint/FindPrint-universal-log-collatz (initialized separately; remote history is not the complete local history). Do not force-push or overwrite it.
+
+```sh
+python -m collatz.v731_735
+python -m collatz.v738_739
+python -m unittest discover -s tests -v
+python -m collatz.v736 --paths 24 --workers 4
+# Optional, real DANCo dependency must be installed and benchmarked first:
+python -m pip install -r requirements-danco.txt
+python -m collatz.v740_danco
+python -m collatz.v736_danco --paths 24 --workers 2 --danco
+```
+
+DANCo is not yet validated with the actual backend. Lean drafts remain uncompiled. The statistical runs are descriptive and use paired perturbations; no universal proof. Raw v7.36 results are in `results/v736.jsonl`.
