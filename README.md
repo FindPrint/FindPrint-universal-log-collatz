@@ -76,3 +76,7 @@ DANCo is not yet validated with the actual backend. Lean drafts remain uncompile
 
 ## v7.44–v7.49 — estimator audit and canonical lifting
 See `notes/v744_749.md` for results, limitations, and reproduction commands. Raw new experiments are retained in `results/v745_controls.jsonl`, `results/v746_cohorts.jsonl`, `results/v748_real_null.jsonl`. Actual DANCo remains blocked by dependency availability and duplicate embeddings; no fabricated estimate. No changes to legacy core. Remote commits may contain only a subset of local artifacts.
+
+### v7.50–v7.59
+
+See `notes/v750_759.md` for independent window-matched null calibration, synthetic estimator benchmarks, exact bit-budget identities and finite descent counterexamples. `results/v759_checkpoint.json` is the compact summary. The raw files and all seeds are retained in the archive. `collatz.v759_replay` independently reproduces the calibration aggregate. DANCo and Lean remain unvalidated in this environment.

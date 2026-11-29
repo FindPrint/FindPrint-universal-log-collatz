@@ -1,0 +1,35 @@
+test_all_cycle_minimum_bounds (test_continuation.ContinuationTests.test_all_cycle_minimum_bounds) ... ok
+test_all_saved_paths_independently (test_continuation.ContinuationTests.test_all_saved_paths_independently) ... ok
+test_arithmetic_mc_small_reproducible (test_continuation.ContinuationTests.test_arithmetic_mc_small_reproducible) ... ok
+test_composition_independent (test_continuation.ContinuationTests.test_composition_independent) ... ok
+test_uniform_counts (test_continuation.ContinuationTests.test_uniform_counts) ... ok
+test_adversarial (test_research.ExactTests.test_adversarial) ... ok
+test_certificate (test_research.ExactTests.test_certificate) ... ok
+test_cylinders (test_research.ExactTests.test_cylinders) ... ok
+test_exact_valuation_counts (test_research.ExactTests.test_exact_valuation_counts) ... ok
+test_hybrid_counts (test_research.ExactTests.test_hybrid_counts) ... ok
+test_hybrid_saved (test_research.ExactTests.test_hybrid_saved) ... ok
+test_shell_uniformity (test_research.ExactTests.test_shell_uniformity) ... ok
+test_solver_independent (test_research.ExactTests.test_solver_independent) ... ok
+test_statistical_raw_exact (test_research.ExactTests.test_statistical_raw_exact) ... ok
+test_statistical_saved (test_research.ExactTests.test_statistical_saved) ... ok
+test_exhaustive_small (test_v727_730.BlockTests.test_exhaustive_small) ... ok
+test_residue (test_v727_730.BlockTests.test_residue) ... ok
+test_cache_and_registry (test_v731_740.DancoWiring.test_cache_and_registry) ... ok
+test_composition_and_solver (test_v731_740.Exact.test_composition_and_solver) ... ok
+test_empty_interval (test_v731_740.Exact.test_empty_interval) ... ok
+test_lyapunov (test_v731_740.Exact.test_lyapunov) ... ok
+test_terminal (test_v731_740.Exact.test_terminal) ... ok
+test_known_word (test_v744_749.Lifting.test_known_word) ... ok
+test_small_words (test_v744_749.Lifting.test_small_words) ... ok
+test_holm (test_v744_749.Stats.test_holm) ... ok
+test_strict_status (test_v744_749.Stats.test_strict_status) ... ok
+test_descent_gaps (test_v750_759.BitBudget.test_descent_gaps) ... ok
+test_exact_chunks (test_v750_759.BitBudget.test_exact_chunks) ... ok
+test_rank (test_v750_759.Calibration.test_rank) ... ok
+test_two_sided (test_v750_759.Calibration.test_two_sided) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 3.315s
+
+OK
