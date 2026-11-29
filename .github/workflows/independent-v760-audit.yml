@@ -2,6 +2,8 @@ name: Independent v7.60 reproducibility audit
 on:
   push:
     branches: ['audit/v760-reproducibility']
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
