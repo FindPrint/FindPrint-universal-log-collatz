@@ -1,0 +1,86 @@
+{
+  "version": "7.22.0",
+  "seed": 722029,
+  "composition_cases": 2000,
+  "finite_interval_crosschecks": 800,
+  "nested_expansive_prefixes": [
+    {
+      "r": 1,
+      "K": 1,
+      "modulus_bits": 3,
+      "minimum_positive_bits": 2,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 2,
+      "K": 2,
+      "modulus_bits": 4,
+      "minimum_positive_bits": 3,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 4,
+      "K": 4,
+      "modulus_bits": 6,
+      "minimum_positive_bits": 5,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 8,
+      "K": 8,
+      "modulus_bits": 10,
+      "minimum_positive_bits": 9,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 16,
+      "K": 16,
+      "modulus_bits": 18,
+      "minimum_positive_bits": 17,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 32,
+      "K": 32,
+      "modulus_bits": 34,
+      "minimum_positive_bits": 33,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 64,
+      "K": 64,
+      "modulus_bits": 66,
+      "minimum_positive_bits": 65,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 128,
+      "K": 128,
+      "modulus_bits": 130,
+      "minimum_positive_bits": 129,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 256,
+      "K": 256,
+      "modulus_bits": 258,
+      "minimum_positive_bits": 257,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 512,
+      "K": 512,
+      "modulus_bits": 514,
+      "minimum_positive_bits": 513,
+      "residue_is_minus_one": true
+    },
+    {
+      "r": 1024,
+      "K": 1024,
+      "modulus_bits": 1026,
+      "minimum_positive_bits": 1025,
+      "residue_is_minus_one": true
+    }
+  ],
+  "scope": "Every finite concatenation has positive representatives. Nested all-ones cylinders have 2-adic limit -1 and empty intersection in positive integers."
+}
