@@ -1,0 +1,30 @@
+completed orbit 0
+completed orbit 1
+completed orbit 2
+completed orbit 3
+completed orbit 4
+completed orbit 5
+completed orbit 6
+completed orbit 7
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+completed orbit 8
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+completed orbit 9
+completed orbit 10
+completed orbit 11
+completed orbit 12
+completed orbit 13
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+completed orbit 14
+completed orbit 15
+completed orbit 16
+completed orbit 17
+completed orbit 18
+completed orbit 19
+completed orbit 20
+completed orbit 21
+completed orbit 22
+completed orbit 23

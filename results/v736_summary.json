@@ -1,0 +1,295 @@
+{
+  "arithmetic": {
+    "series": 48,
+    "finite_estimates": 1339,
+    "diagnostic_statuses": {
+      "step1_white_noise_q5": {
+        "ok": 1048,
+        "insufficient_or_constant": 344
+      },
+      "step2_local_volatility": {
+        "ok": 1048,
+        "insufficient_or_constant": 344
+      },
+      "step3_hurst_drift": {
+        "ok": 1038,
+        "insufficient_or_constant": 354
+      },
+      "step4_fft_spectral": {
+        "ok": 1042,
+        "insufficient_or_constant": 350
+      }
+    },
+    "finite_rolling": 28139,
+    "per_estimator": {
+      "Higuchi": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "DFA": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Katz": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Hurst": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "SampleEn": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Petrosian": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Sevcik": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "BoxCounting": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "PermutationEntropy": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "CorrelationD2": {
+        "finite_full": 45,
+        "finite_windows": 0
+      },
+      "GrassbergerProcaccia": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "InformationD1": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "LevinaBickel": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "TwoNN": {
+        "finite_full": 46,
+        "finite_windows": 944
+      },
+      "PCA_Participation": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "LyapunovRosenstein": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "SpectralBeta": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "KolmogorovLZ": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "VisibilityGraph": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Danco": {
+        "finite_full": 0,
+        "finite_windows": 0
+      },
+      "FisherDimension": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "LocalPCA": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "GraphCluster": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "PersistentHomology": {
+        "finite_full": 48,
+        "finite_windows": 1275
+      },
+      "MFA": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "MFDFASpectrum": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "Autocorr1": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Skewness": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Kurtosis": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      }
+    }
+  },
+  "gaussian": {
+    "series": 48,
+    "finite_estimates": 1344,
+    "diagnostic_statuses": {
+      "step1_white_noise_q5": {
+        "ok": 1055,
+        "insufficient_or_constant": 337
+      },
+      "step2_local_volatility": {
+        "ok": 1055,
+        "insufficient_or_constant": 337
+      },
+      "step3_hurst_drift": {
+        "ok": 1048,
+        "insufficient_or_constant": 344
+      },
+      "step4_fft_spectral": {
+        "ok": 1054,
+        "insufficient_or_constant": 338
+      }
+    },
+    "finite_rolling": 28373,
+    "per_estimator": {
+      "Higuchi": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "DFA": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Katz": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Hurst": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "SampleEn": {
+        "finite_full": 48,
+        "finite_windows": 1157
+      },
+      "Petrosian": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Sevcik": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "BoxCounting": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "PermutationEntropy": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "CorrelationD2": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "GrassbergerProcaccia": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "InformationD1": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "LevinaBickel": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "TwoNN": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "PCA_Participation": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "LyapunovRosenstein": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "SpectralBeta": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "KolmogorovLZ": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "VisibilityGraph": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Danco": {
+        "finite_full": 0,
+        "finite_windows": 0
+      },
+      "FisherDimension": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "LocalPCA": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "GraphCluster": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "PersistentHomology": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "MFA": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "MFDFASpectrum": {
+        "finite_full": 48,
+        "finite_windows": 0
+      },
+      "Autocorr1": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Skewness": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      },
+      "Kurtosis": {
+        "finite_full": 48,
+        "finite_windows": 1296
+      }
+    }
+  },
+  "design": {
+    "seed": 736031,
+    "orbits": 24,
+    "series": 96,
+    "steps": 128,
+    "windows": 27,
+    "estimator_slots": 2784,
+    "diagnostic_slots": 11136,
+    "rolling_slots": 75168,
+    "scope": "Paired Gaussian perturbation of same arithmetic orbit, not independent Monte Carlo replicate series per model; descriptive pilot; DANCo unimplemented."
+  }
+}
