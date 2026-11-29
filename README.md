@@ -1,82 +1,77 @@
-# UNIVERSAL_LOG — Collatz, continuation v7.14–v7.23
-Extension modulaire indépendante du moteur universel v7.13, dont une copie intacte est dans `legacy/`. L'archive originale n'a pas été modifiée; son SHA256 est fourni. Chaque étape a un commit/tag local. Aucune revendication de résolution de Collatz, d'originalité bibliographique ou de preuve formelle compilée.
+# UNIVERSAL_LOG — Collatz research
 
-## Exécution (depuis la racine)
-Python 3.13 recommandé. Le noyau exact est standard-library uniquement. Les tests utilisent également les artefacts enregistrés.
+Reproducible computational and mathematical research on the Collatz conjecture, exact valuation cylinders, arithmetic constraints, and the UNIVERSAL_LOG complexity estimators. This repository preserves the historical universal engine and extends it through independent, modular research. **The Collatz conjecture remains open.** No originality, universal convergence proof, or compiled formal proof is claimed.
 
-```
+## Repository scope and provenance
+
+- `legacy/`: unchanged v7.13 universal engine, its original certificate and verifier, and the byte-for-byte source archive (v7.6–v7.13). Historical French documents and source artifacts are retained as received.
+- `collatz/`: versioned Python research modules (v7.14–v7.59).
+- `notes/`: mathematical derivations, experimental methods, results, counterexamples, and limitations.
+- `results/`: raw JSONL/CSV, summaries, execution logs, fixed seeds, and diagnostic statuses.
+- `tests/`: independent regression and arithmetic checks.
+- `formal/`: Lean 4 source drafts; **not yet compiled or formally certified**.
+- `scripts/`: integrity verification and safe full-history publication.
+- `MANIFEST_SHA256.json`: SHA-256 of every tracked file except the manifest itself.
+- `SOURCE_ARCHIVE_SHA256.txt`: original source archive checksum.
+- `CONTRIBUTING.md`: publication and reproducibility requirements.
+
+The complete research history should be available on the `research-complete` branch of [the dedicated GitHub repository](https://github.com/FindPrint/FindPrint-universal-log-collatz). The existing `main` branch was initialized separately as a partial checkpoint. Do not force-push either branch. A branch or commit is considered published only after its remote ref has been verified.
+
+## Quick start
+
+Python 3.13 is the reference environment. From the repository root:
+
+```sh
+python scripts/verify_manifest.py
+python -m pip install -r requirements-statistics.txt
 python -m unittest discover -s tests -v
 python -m collatz.reproduce_exact
 python -m collatz.v720
-```
-
-Pour relancer le pilote statistique (plus lent):
-
-```
-python -m pip install -r requirements-statistics.txt
-python -m collatz.v718
-```
-
-`COLLATZ_WORKERS` permet de limiter les processus. Les versions exactes produisent des JSON déterministes; les décimales de présentation utilisent les flottants Python. Le pilote statistique dépend des versions de NumPy/SciPy/BLAS et de l'environnement, et n'est pas garanti bit-à-bit sur toutes les architectures. `results/v718_run.log` conserve les avertissements du run. `formal/` contient un brouillon Lean non compilé, voir note v7.19. Le workflow GitHub teste les artefacts et les régénérations exactes; il n'a pas encore été exécuté sur GitHub.
-
-## Versions
-- v7.14: certificat rationnel, coquilles j>=16.
-- v7.15: DP exact et obstruction par rotation cyclique.
-- v7.16: solveur de cylindres/contraintes, vérification brute de 4 coquilles.
-- v7.17: 53 cas adversariaux, cap explicite.
-- v7.18: pilote des 29 emplacements d'estimateurs et 4 diagnostics, MC 50; DANCo non implémenté.
-- v7.19: brouillon de formalisation Lean (non compilé).
-- v7.20: exclusion finie de tous les impairs 3<=n<2^25 par première descente; pas de résultat universel.
-
-Les fichiers `notes/` distinguent les démonstrations, les expériences, les limites et les non-revendications.
-
-## Publication Git
-La création de la branche distante `research/collatz-v7.14-v7.17-20261129` dans `FindPrint/universal-log-research` a renvoyé HTTP 403 de l'intégration. Aucun fichier distant modifié. L'historique est autonome: le bundle peut être cloné puis poussé vers une **nouvelle branche** ou un nouveau dépôt. Ne pas fusionner automatiquement l'historique autonome à main.
-
-## Continuation v7.21–v7.23
-- v7.21 : deux modèles nuls arithmétiques; 8192 préfixes de 128 valuations; graines et mots bruts.
-- v7.22 : composition exacte, 2000 contrôles et 800 énumérations finies; obstruction des cylindres imbriqués.
-- v7.23 : borne entière sur le minimum des cycles de longueur donnée, conditionnée au certificat v7.20; 512 longueurs accélérées exclues pour les cycles non triviaux. Critère de stabilisation des résidus.
-
-```sh
 python -m collatz.v721
 python -m collatz.v722
 python -m collatz.v723
-python -m unittest discover -s tests -v
+python -m collatz.v759_replay results/v750_calibration.jsonl results/v751_extra.jsonl --expected results/v759_checkpoint.json
 ```
 
-Les nouveaux artefacts sont déterministes dans l'environnement testé; les fichiers JSON de probabilités contiennent des approximations d'affichage. Les tests vérifient indépendamment les 8192 mots de valuations. Le modèle nul arithmétique n'est pas encore intégré aux 29 estimateurs et aux quatre diagnostics; DANCo et Lean restent à terminer.
+The exact arithmetic core requires only the Python standard library. The complete test suite and calibration replay require the pinned statistics dependencies. Timing and numerical results may vary across NumPy/SciPy/BLAS builds and architectures; recorded raw outputs are retained. Running a generator can overwrite that module's saved result file: reproduce in a fresh clone or disposable worktree, not over a frozen release. Use `COLLATZ_WORKERS` or module-specific worker flags to limit resource usage.
 
-## Nouveau dépôt dédié
-Nom proposé : `FindPrint/universal-log-collatz`. Nouvelle tentative de création de branche sur le dépôt existant : HTTP 403. L'intégration ne propose pas la création de dépôts. Aucun dépôt distant n'a été créé. Pour publier, créer un dépôt vide (sans README, licence ni .gitignore initial) sur https://github.com/new puis cloner le bundle et pousser tous les tags :
+## Research milestones
 
-```powershell
-git clone UNIVERSAL_LOG_COLLATZ_v7.14-v7.23.git.bundle universal-log-collatz
-cd universal-log-collatz
-git branch -M main
-git remote set-url origin https://github.com/FindPrint/universal-log-collatz.git
-git push -u origin main --tags
-```
+| Versions | Research and status |
+|---|---|
+| v7.14–v7.17 | Rational dyadic certificate, prefix counting, finite cylinder solver, adversarial tests. See `notes/v7.14.md` through `notes/v7.17.md`. |
+| v7.18–v7.20 | Descriptive 29-slot estimator pilot, uncompiled Lean draft, finite first-descent verification below 2^25. See `notes/v7.18.md` through `notes/v7.20.md`. |
+| v7.21–v7.23 | Arithmetic nulls, cylinder composition, finite cycle exclusions conditional on the descent certificate. See `notes/v721.md`–`notes/v723.md`. |
+| v7.24–v7.30 | Optional DANCo adapter, paired Monte Carlo pilot, repeated-block defect, canonical stabilization, finite descent checks. See `notes/v724_726.md` and `notes/v727_730.md`. |
+| v7.31–v7.40 | Mixed-block defects, joint congruences, finite solver, aperiodic prefixes, Lyapunov obstructions, paired estimator pilot. See `notes/v731_740.md`. |
+| v7.44–v7.49 | Estimator availability, window overlap, arithmetic null reconstruction, incremental canonical lifting, quality flags. See `notes/v744_749.md`. |
+| v7.50–v7.59 | Window-matched null calibration, independent calibration replay, synthetic benchmarks, exact bit-budget identities, finite certificate gaps. See `notes/v750_759.md`. |
 
-## Continuation v7.24–v7.40
-See `notes/v724_726.md`, `notes/v727_730.md`, `notes/v731_740.md`. The actual remote is https://github.com/FindPrint/FindPrint-universal-log-collatz (initialized separately; remote history is not the complete local history). Do not force-push or overwrite it.
+## Statistical reproduction
+
+The historical 29 estimator slots and four original noise diagnostics are retained. The new calibration is supplemental, not a replacement. Constant and zero fluxes, missing positions, invalid outputs, and negative results remain documented. DANCo is an unvalidated optional adapter; the actual backend was unavailable in the recorded environment. Do not interpret 29 declared slots as 29 numerically validated estimators. Ripser was also unavailable in the recorded environment.
 
 ```sh
-python -m collatz.v731_735
-python -m collatz.v738_739
-python -m unittest discover -s tests -v
+python -m collatz.v718
 python -m collatz.v736 --paths 24 --workers 4
-# Optional, real DANCo dependency must be installed and benchmarked first:
+python -m collatz.v750_calibration
+python -m collatz.v751_split_calibration
+python -m collatz.v752_755_benchmark
+python -m collatz.v756_758_arithmetic
+python -m collatz.v759_replay results/v750_calibration.jsonl results/v751_extra.jsonl --expected results/v759_checkpoint.json
+# Optional; benchmark the real backend before enabling it in research runs.
 python -m pip install -r requirements-danco.txt
 python -m collatz.v740_danco
-python -m collatz.v736_danco --paths 24 --workers 2 --danco
 ```
 
-DANCo is not yet validated with the actual backend. Lean drafts remain uncompiled. The statistical runs are descriptive and use paired perturbations; no universal proof. Raw v7.36 results are in `results/v736.jsonl`.
+The v7.50–v7.51 calibration uses independent fit/calibration/holdout cohorts and matched window overlap. It is a pilot; there is no familywise inference across all estimators, no claim of predictive accuracy, and no universal null model. See `results/v759_checkpoint.json` and `notes/v750_759.md` for the actual scope and results. The proof status, finite experiments, and unresolved questions are intentionally separated.
 
-## v7.44–v7.49 — estimator audit and canonical lifting
-See `notes/v744_749.md` for results, limitations, and reproduction commands. Raw new experiments are retained in `results/v745_controls.jsonl`, `results/v746_cohorts.jsonl`, `results/v748_real_null.jsonl`. Actual DANCo remains blocked by dependency availability and duplicate embeddings; no fabricated estimate. No changes to legacy core. Remote commits may contain only a subset of local artifacts.
+## Full-history publication
 
-### v7.50–v7.59
+The portable Git bundle includes all research commits, tags, raw data, tests and the original source archive. To publish it without rewriting the existing remote history, use the publication script from the downloaded bundle or its accompanying standalone copy:
 
-See `notes/v750_759.md` for independent window-matched null calibration, synthetic estimator benchmarks, exact bit-budget identities and finite descent counterexamples. `results/v759_checkpoint.json` is the compact summary. The raw files and all seeds are retained in the archive. `collatz.v759_replay` independently reproduces the calibration aggregate. DANCo and Lean remain unvalidated in this environment.
+```sh
+python publish_bundle.py UNIVERSAL_LOG_COLLATZ_complete_v7.59.git.bundle
+```
+
+The script verifies the bundle, clones it into a temporary directory, checks the exact manifest and original archive hash, pushes `research-complete` and tags atomically, then verifies the remote branch and tags. It requires Git and write access to the dedicated repository. If a non-fast-forward update or tag conflict occurs, publication stops rather than overwriting existing history. See `docs/PUBLICATION.md`.
