@@ -1,0 +1,49 @@
+{
+  "beta": "158497/100000",
+  "z": "158497/116994",
+  "Q": "2366267/2500000",
+  "alpha": "315463/500000",
+  "alpha_beta": "49999939111/50000000000",
+  "chernoff_cross_multiplication": {
+    "lhs_lt_rhs": true,
+    "lhs_fingerprint": {
+      "bit_length": 4863243,
+      "sha256_be_bytes": "e15ae273c3fd4ebbb33fd2f34f591e0ab202413fca3df73f76cc3289a7987ce7"
+    },
+    "rhs_fingerprint": {
+      "bit_length": 4863243,
+      "sha256_be_bytes": "2d3d78deeec90df128106dedb1c4f6dd210057020357695f22336fe13acddb8b"
+    }
+  },
+  "block": {
+    "length": 100000,
+    "valuation_sum": 158497,
+    "repetitions_for_half": 2,
+    "two_block_slope_lt_half": true
+  },
+  "minimum_r": 200000,
+  "j_for_minimum_r": 316995,
+  "j_for_h_le_j": 821167,
+  "minimum_shell_j": 821167,
+  "shell_start": {
+    "j": 821167,
+    "r": 518095,
+    "h": 821166,
+    "offset_bound_le_2_power_j": true
+  },
+  "delta_decimal": 0.0500420371121267,
+  "count_exponent_decimal": 0.9499579628878733,
+  "terras_entropy_saving_decimal": 0.05004447281166957,
+  "gap_to_terras_saving": 2.4356995428700956e-06,
+  "checks": {
+    "beta_gt_log2_3_exact": true,
+    "alpha_beta_lt_one_exact": true,
+    "z_is_chernoff_optimizer_exact": true,
+    "chernoff_q_lt_Q_exact": true,
+    "block_beta_is_integer_exact": true,
+    "two_block_slope_lt_half_exact": true,
+    "minimum_r_reached_at_shell_start": true,
+    "modulus_exponent_fits_shell_at_start": true,
+    "affine_offset_shell_bound_at_start": true
+  }
+}
