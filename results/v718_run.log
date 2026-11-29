@@ -1,0 +1,42 @@
+/mnt/data/collatz_research_continuation/legacy/UNIVERSAL_LOG_v7.13.0_universal_collatz.py:1805: RankWarning: Polyfit may be poorly conditioned
+  slope = float(np.polyfit(np.log(radii[good]), np.log(corr[good]), 1)[0])
+calibration_orbit log_size
+calibration_orbit valuation
+calibration_orbit cumulative_valuation
+calibration_orbit multiplicative_drift
+calibration_orbit instant_correction
+calibration_orbit real_drift
+calibration_orbit log_peak
+calibration_orbit log_distance
+validation_orbit log_size
+validation_orbit valuation
+validation_orbit cumulative_valuation
+validation_orbit multiplicative_drift
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+validation_orbit instant_correction
+validation_orbit real_drift
+validation_orbit log_peak
+validation_orbit log_distance
+geometric_cylinder_null log_size
+geometric_cylinder_null valuation
+geometric_cylinder_null cumulative_valuation
+geometric_cylinder_null multiplicative_drift
+geometric_cylinder_null instant_correction
+geometric_cylinder_null real_drift
+geometric_cylinder_null log_peak
+geometric_cylinder_null log_distance
+fixed_point_control log_size
+fixed_point_control valuation
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+fixed_point_control cumulative_valuation
+fixed_point_control multiplicative_drift
+fixed_point_control instant_correction
+fixed_point_control real_drift
+fixed_point_control log_peak
+fixed_point_control log_distance
