@@ -1,6 +1,11 @@
-import Mathlib
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.Order.Field.Basic
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.ByContra
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
 
-/- Draft formalization of the elementary non-descent lemma only.
+/- Formalization of the elementary non-descent lemma.
    It does not formalize the density theorem or Collatz conjecture. -/
 open scoped BigOperators
 

@@ -1,77 +1,42 @@
-# UNIVERSAL_LOG — Collatz research
+# UNIVERSAL_LOG Collatz research
 
-Reproducible computational and mathematical research on the Collatz conjecture, exact valuation cylinders, arithmetic constraints, and the UNIVERSAL_LOG complexity estimators. This repository preserves the historical universal engine and extends it through independent, modular research. **The Collatz conjecture remains open.** No originality, universal convergence proof, or compiled formal proof is claimed.
+This project studies exact Collatz valuation words, finite descent certificates, and 29 complexity estimators. The current release is [v7.60](https://github.com/FindPrint/FindPrint-universal-log-collatz/releases/tag/v7.60). The default branch contains the research code, raw data and version history. The [citation file](CITATION.cff) gives the version to cite.
 
-## Repository scope and provenance
+## Reproduce the research
 
-- `legacy/`: unchanged v7.13 universal engine, its original certificate and verifier, and the byte-for-byte source archive (v7.6–v7.13). Historical French documents and source artifacts are retained as received.
-- `collatz/`: versioned Python research modules (v7.14–v7.59).
-- `notes/`: mathematical derivations, experimental methods, results, counterexamples, and limitations.
-- `results/`: raw JSONL/CSV, summaries, execution logs, fixed seeds, and diagnostic statuses.
-- `tests/`: independent regression and arithmetic checks.
-- `formal/`: Lean 4 source drafts; **not yet compiled or formally certified**.
-- `scripts/`: integrity verification and safe full-history publication.
-- `MANIFEST_SHA256.json`: SHA-256 of every tracked file except the manifest itself.
-- `SOURCE_ARCHIVE_SHA256.txt`: original source archive checksum.
-- `CONTRIBUTING.md`: publication and reproducibility requirements.
-
-The complete research history should be available on the `research-complete` branch of [the dedicated GitHub repository](https://github.com/FindPrint/FindPrint-universal-log-collatz). The existing `main` branch was initialized separately as a partial checkpoint. Do not force-push either branch. A branch or commit is considered published only after its remote ref has been verified.
-
-## Quick start
-
-Python 3.13 is the reference environment. From the repository root:
+Use CPython 3.13.5 for numerical reproduction. The exact arithmetic modules only need the Python standard library.
 
 ```sh
+git clone https://github.com/FindPrint/FindPrint-universal-log-collatz.git
+cd FindPrint-universal-log-collatz
+git checkout v7.60
+python -m pip install -r requirements-statistics.txt -r requirements-danco.txt
 python scripts/verify_manifest.py
-python -m pip install -r requirements-statistics.txt
 python -m unittest discover -s tests -v
-python -m collatz.reproduce_exact
-python -m collatz.v720
-python -m collatz.v721
-python -m collatz.v722
-python -m collatz.v723
-python -m collatz.v759_replay results/v750_calibration.jsonl results/v751_extra.jsonl --expected results/v759_checkpoint.json
+python -m collatz.v760_verify --all --workers 2
 ```
 
-The exact arithmetic core requires only the Python standard library. The complete test suite and calibration replay require the pinned statistics dependencies. Timing and numerical results may vary across NumPy/SciPy/BLAS builds and architectures; recorded raw outputs are retained. Running a generator can overwrite that module's saved result file: reproduce in a fresh clone or disposable worktree, not over a frozen release. Use `COLLATZ_WORKERS` or module-specific worker flags to limit resource usage.
+The two new cohorts contain 16 pairs of independent integer and geometric paths. The mean paired change in valuation autocorrelation was −0.0531 with a 95% bootstrap interval of [−0.1111, 0.0023]. Four original noise diagnostics are retained for every rolling estimator sequence, with missing and constant outputs preserved. The primary interval includes zero. [Protocol](notes/v760_protocol.md) · [Results and raw data](notes/v760.md)
 
-## Research milestones
+## Restore the historical archive
 
-| Versions | Research and status |
-|---|---|
-| v7.14–v7.17 | Rational dyadic certificate, prefix counting, finite cylinder solver, adversarial tests. See `notes/v7.14.md` through `notes/v7.17.md`. |
-| v7.18–v7.20 | Descriptive 29-slot estimator pilot, uncompiled Lean draft, finite first-descent verification below 2^25. See `notes/v7.18.md` through `notes/v7.20.md`. |
-| v7.21–v7.23 | Arithmetic nulls, cylinder composition, finite cycle exclusions conditional on the descent certificate. See `notes/v721.md`–`notes/v723.md`. |
-| v7.24–v7.30 | Optional DANCo adapter, paired Monte Carlo pilot, repeated-block defect, canonical stabilization, finite descent checks. See `notes/v724_726.md` and `notes/v727_730.md`. |
-| v7.31–v7.40 | Mixed-block defects, joint congruences, finite solver, aperiodic prefixes, Lyapunov obstructions, paired estimator pilot. See `notes/v731_740.md`. |
-| v7.44–v7.49 | Estimator availability, window overlap, arithmetic null reconstruction, incremental canonical lifting, quality flags. See `notes/v744_749.md`. |
-| v7.50–v7.59 | Window-matched null calibration, independent calibration replay, synthetic benchmarks, exact bit-budget identities, finite certificate gaps. See `notes/v750_759.md`. |
+The 62 recovery parts reconstruct the complete v7.59 Git bundle. From the repository root, run `python transport/restore_bundle.py`, then follow the [archive verification instructions](PUBLICATION_STATUS.md). The full original v7.6–v7.13 source archive is also present in [legacy/source_archive](legacy/source_archive). The [publication guide](docs/PUBLICATION.md) explains the two histories.
 
-## Statistical reproduction
+## Research index
 
-The historical 29 estimator slots and four original noise diagnostics are retained. The new calibration is supplemental, not a replacement. Constant and zero fluxes, missing positions, invalid outputs, and negative results remain documented. DANCo is an unvalidated optional adapter; the actual backend was unavailable in the recorded environment. Do not interpret 29 declared slots as 29 numerically validated estimators. Ripser was also unavailable in the recorded environment.
+| Version | Question and evidence | Reproduction entry point |
+|---|---|---|
+| v7.13 | Historical universal engine, certificate and verifier in [legacy](legacy) | [Original research note](legacy/COLLATZ_v7.13.0_RESEARCH_NOTE.md) |
+| v7.14–17 | [Rational dyadic certificate](notes/v7.14.md), weighted prefix counts, finite cylinder exclusions and adversarial starts | `python -m collatz.reproduce_exact` |
+| v7.18–20 | [Estimator pilot](notes/v7.18.md), non-descent lemma and [finite descent below 2^25](notes/v7.20.md) | `python -m collatz.v720` |
+| v7.21–23 | [Uniform-residue null](notes/v721.md), [cylinder composition](notes/v722.md) and [finite cycle bounds](notes/v723.md) | `python -m collatz.v721 --legacy`, then `python -m collatz.v722` and `python -m collatz.v723` |
+| v7.24–40 | [DANCo and paired pilots](notes/v724_726.md), [block defects](notes/v727_730.md), [mixed blocks and estimator windows](notes/v731_740.md) | `python -m collatz.v740_danco` |
+| v7.44–49 | [Window overlap, estimator availability and realized permutations](notes/v744_749.md) | `python -m collatz.v748_real_null` |
+| v7.50–59 | [Calibration, synthetic benchmarks, bit-budget identities and growth-family erratum](notes/v750_759.md) | `python -m collatz.v759_replay results/v750_calibration.jsonl results/v751_extra.jsonl --expected results/v759_checkpoint.json` |
+| v7.60 | [Censoring correction, two new cohorts and the bit-boundary pilot](notes/v760.md) | `python -m collatz.v760_pilot --with-danco --output ../collatz-v760-fresh` |
 
-```sh
-python -m collatz.v718
-python -m collatz.v736 --paths 24 --workers 4
-python -m collatz.v750_calibration
-python -m collatz.v751_split_calibration
-python -m collatz.v752_755_benchmark
-python -m collatz.v756_758_arithmetic
-python -m collatz.v759_replay results/v750_calibration.jsonl results/v751_extra.jsonl --expected results/v759_checkpoint.json
-# Optional; benchmark the real backend before enabling it in research runs.
-python -m pip install -r requirements-danco.txt
-python -m collatz.v740_danco
-```
+## Scope of the evidence
 
-The v7.50–v7.51 calibration uses independent fit/calibration/holdout cohorts and matched window overlap. It is a pilot; there is no familywise inference across all estimators, no claim of predictive accuracy, and no universal null model. See `results/v759_checkpoint.json` and `notes/v750_759.md` for the actual scope and results. The proof status, finite experiments, and unresolved questions are intentionally separated.
+Lean 4.19.0 checks three statements: the elementary non-descent bound, block-defect composition and an affine identity. Run `lake build` in [formal](formal) with the pinned toolchain. The finite counting certificates, numerical pilots and the open Collatz conjecture have separate scopes. Scientific notes state the assumptions and limits for each result.
 
-## Full-history publication
-
-The portable Git bundle includes all research commits, tags, raw data, tests and the original source archive. To publish it without rewriting the existing remote history, use the publication script from the downloaded bundle or its accompanying standalone copy:
-
-```sh
-python publish_bundle.py UNIVERSAL_LOG_COLLATZ_complete_v7.59.git.bundle
-```
-
-The script verifies the bundle, clones it into a temporary directory, checks the exact manifest and original archive hash, pushes `research-complete` and tags atomically, then verifies the remote branch and tags. It requires Git and write access to the dedicated repository. If a non-fast-forward update or tag conflict occurs, publication stops rather than overwriting existing history. See `docs/PUBLICATION.md`.
+The historical generators write into `results/`. Use a disposable checkout to reproduce an older release. The v7.60 pilot publishes into a new output directory. The extra DANCo dependencies are optional for users of the historical estimator registry. The [contribution standard](CONTRIBUTING.md) describes numerical tolerances, data retention and publication checks.

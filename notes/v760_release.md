@@ -1,0 +1,5 @@
+The default checkout includes the complete research tree, raw results, both historical lineages and the 62-part v7.59 recovery archive.
+
+This release corrects the growth-family valuation for odd horizons and keeps partially observable Collatz prefixes with their per-horizon denominators. Two new cohorts supply 16 arithmetic/geometric pairs. Across the finite-bit boundary the mean paired autocorrelation change was −0.0531, with a 95% orbit-pair bootstrap interval of [−0.1111, 0.0023]. All 29 estimator slots and all four original diagnostics are retained on every path. The release workflow runs the seeded replay and builds both Lean sources.
+
+[Results, protocols and raw data](https://github.com/FindPrint/FindPrint-universal-log-collatz/blob/v7.60/notes/v760.md) · [Reproduction instructions](https://github.com/FindPrint/FindPrint-universal-log-collatz/blob/v7.60/README.md) · [Historical archive](https://github.com/FindPrint/FindPrint-universal-log-collatz/blob/v7.60/PUBLICATION_STATUS.md)

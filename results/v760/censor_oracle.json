@@ -1,0 +1,69 @@
+{
+  "paths": 128,
+  "accepted": 29,
+  "censored": 99,
+  "observed_steps": 439,
+  "mean_valuation": 1.7289293849658314,
+  "valuation_histogram": {
+    "1": 248,
+    "2": 111,
+    "3": 48,
+    "4": 20,
+    "5": 8,
+    "6": 3,
+    "7": 1
+  },
+  "horizons": [
+    {
+      "r": 1,
+      "observed": 127,
+      "censored": 1,
+      "prefix_hits": 64,
+      "terminal_hits": 64,
+      "exact_prefix_probability": 0.5,
+      "exact_terminal_probability": 0.5
+    },
+    {
+      "r": 2,
+      "observed": 120,
+      "censored": 8,
+      "prefix_hits": 48,
+      "terminal_hits": 64,
+      "exact_prefix_probability": 0.375,
+      "exact_terminal_probability": 0.5
+    },
+    {
+      "r": 3,
+      "observed": 99,
+      "censored": 29,
+      "prefix_hits": 32,
+      "terminal_hits": 40,
+      "exact_prefix_probability": 0.25,
+      "exact_terminal_probability": 0.3125
+    },
+    {
+      "r": 4,
+      "observed": 64,
+      "censored": 64,
+      "prefix_hits": 26,
+      "terminal_hits": 44,
+      "exact_prefix_probability": 0.203125,
+      "exact_terminal_probability": 0.34375
+    },
+    {
+      "r": 5,
+      "observed": 29,
+      "censored": 99,
+      "prefix_hits": 19,
+      "terminal_hits": 29,
+      "exact_prefix_probability": 0.1484375,
+      "exact_terminal_probability": 0.2265625
+    }
+  ],
+  "first_valuation_one": {
+    "hits": 64,
+    "known": 128,
+    "among_complete_hits": 22,
+    "among_complete_known": 29
+  }
+}

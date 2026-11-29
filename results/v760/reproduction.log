@@ -1,0 +1,10 @@
+v7.60 reference verification
+Environment: CPython 3.13.5; Linux x86_64; single-threaded BLAS.
+
+unit_tests: Ran 37 tests in 3.918s
+seeded_full_replay: Reproduced 102 calibration records, 16 independent pairs and 36 DANCo cases.
+historical_bundle: The bundle records a complete history.
+second_fresh_pilot_run: both compressed cohorts and the summary match byte for byte with 3 versus 4 workers.
+v7.14–17, v7.20–23 and v7.56–58: regenerated frozen outputs match Git.
+DANCo: 27 of 36 benchmark cases finite; 9 invalid line cases retained.
+Ripser: absent; missing estimator values are retained.

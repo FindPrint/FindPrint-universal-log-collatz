@@ -1,6 +1,7 @@
-import Mathlib
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
 
-/- Draft, not compiled: composition of two affine maps over integers,
+/- Composition of two affine maps over integers,
    with denominators represented by P and Q and a cleared relation. -/
 theorem blockDefectComposition (A B C E P Q n x : ℤ)
     (h : P * x = A * n + B) :

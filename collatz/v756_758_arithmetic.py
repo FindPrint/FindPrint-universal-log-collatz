@@ -4,7 +4,16 @@ from random import Random
 from pathlib import Path
 from .v727_730 import step,affine
 from .v747_arithmetic import lift
+from .v716 import v2
 SEED=756029
+
+def next_growth_valuation(horizon):
+    """v2(2 * (3**(horizon + 1) - 1)) after the growing prefix."""
+    if horizon < 0:
+        raise ValueError("horizon must be nonnegative")
+    if horizon % 2 == 0:
+        return 2
+    return 3 + v2(horizon + 1)
 
 def run():
     rng=Random(SEED);stats=[];checks=0
@@ -45,7 +54,7 @@ def run():
         n=(1<<(H+1))-1;x=n
         for i in range(H):
             y,k=step(x);assert k==1 and y>x;x=y
-        y,k=step(x);assert k>=2
+        y,k=step(x);assert k==next_growth_valuation(H)
         witnesses.append(dict(bits=n.bit_length(),expansive_steps=H,next_valuation=k))
     return dict(seed=SEED,bit_checks=checks,bit_stats=stats,finite_descent=dict(limit=1<<17,unresolved=unresolved,gaps=gaps,shells=shells),witnesses=witnesses,scope='Bit budget identities are exact but tautological for known positive starts. Finite certificate is sufficient, not a global descent proof.')
 if __name__=='__main__':Path('results/v756_758.json').write_text(json.dumps(run(),indent=2)+'\n')

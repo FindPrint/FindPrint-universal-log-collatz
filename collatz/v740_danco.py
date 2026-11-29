@@ -3,9 +3,10 @@ Never impute or substitute another estimator. Backend test doubles are not valid
 """
 from collections import OrderedDict,Counter
 from copy import deepcopy
+from contextlib import redirect_stdout
 from dataclasses import dataclass
 from importlib.metadata import version
-import math,time,json
+import math,time,json,sys
 import numpy as np
 
 @dataclass(frozen=True)
@@ -27,6 +28,7 @@ class Danco:
             self.backend=DANCo;self.backend_version=version('scikit-dimension')
         else:self.backend=backend;self.backend_version='TEST_DOUBLE'
     def invalid(self,status):
+        self.last_status=status
         self.status[status]+=1;return float('nan')
     def cloud(self,x):
         c=self.config;x=np.asarray(x,dtype=float)
@@ -47,6 +49,7 @@ class Danco:
                 self.cache[key]=deepcopy(data);self.cache.move_to_end(key)
                 while len(self.cache)>c.cache_size:self.cache.popitem(last=False)
             if not math.isfinite(val) or not 0<val<=x.shape[1]+1:return self.invalid('invalid_output')
+            self.last_status='ok'
             self.status['ok']+=1;return val
         except Exception as exc:
             return self.invalid('backend_error:'+type(exc).__name__)
@@ -80,6 +83,9 @@ def benchmark(seed=740024):
             for rep in range(3):
                 q,_=np.linalg.qr(rng.normal(size=(5,d)));x=rng.uniform(-1,1,size=(N,d))@q.T
                 a=cold.cloud(x);b=warm.cloud(x)
-                rows.append({'N':N,'truth':d,'replicate':rep,'cold':a if math.isfinite(a) else None,'cached':b if math.isfinite(b) else None,'equal':math.isfinite(a) and math.isfinite(b) and math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-10)})
+                rows.append({'N':N,'truth':d,'replicate':rep,'cold':a if math.isfinite(a) else None,'cached':b if math.isfinite(b) else None,'cold_status':cold.last_status,'cached_status':warm.last_status,'equal':math.isfinite(a) and math.isfinite(b) and math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-10)})
     return {'backend_version':warm.backend_version,'seed':seed,'rows':rows,'cold_times':cold.times,'cached_times':warm.times,'cold_status':dict(cold.status),'cached_status':dict(warm.status)}
-if __name__=='__main__':print(json.dumps(benchmark(),indent=2,allow_nan=False))
+if __name__ == '__main__':
+    with redirect_stdout(sys.stderr):
+        report = benchmark()
+    print(json.dumps(report, indent=2, allow_nan=False))

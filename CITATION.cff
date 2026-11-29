@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the tagged version used in your analysis."
+title: "UNIVERSAL_LOG Collatz research"
+authors:
+  - name: "FindPrint"
+version: "7.60"
+date-released: 2026-11-29
+repository-code: "https://github.com/FindPrint/FindPrint-universal-log-collatz"
+url: "https://github.com/FindPrint/FindPrint-universal-log-collatz/releases/tag/v7.60"
+type: software
