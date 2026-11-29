@@ -16,7 +16,7 @@ def count_res(res,mod,lo,hi):
     a=first_in(res,mod,lo)
     return max(0,1+(hi-a)//mod)
 
-def solve(j,r=None):
+def solve(j,r=None,return_nodes=False):
     default,_=shell(j)
     r=default if r is None else r
     if not 1<=r<=default: raise ValueError('1<=r<=floor(j/beta)')
@@ -38,7 +38,8 @@ def solve(j,r=None):
         nodes=nxt
         stats.append({'depth':s,'branches':len(nodes),'surviving_integers':sum(count_res(R,M,lo,top) for _,_,_,top,R,M in nodes),
                       'affine_pruned_branches':affine_pruned,'empty_congruence_branches':empty_pruned})
-    return {'j':j,'r':r,'shell_odd_count':1<<(j-1),'stats':stats}
+    result={'j':j,'r':r,'shell_odd_count':1<<(j-1),'stats':stats}
+    return (result,nodes) if return_nodes else result
 
 def brute(j,r):
     out=[0]*r
